@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this record, please cite it as below."
+type: dataset
+title: "Veriql Forecast record"
+abstract: >-
+  Public, append-only copy of the hash-chained, FreeTSA time-stamped record of
+  Veriql Forecast's published 8-hour and 24-hour price ranges and touch chances,
+  with the live scorecard, outcome record and change log. Forecast, not
+  financial advice.
+authors:
+  - name: "Veriql"
+    website: "https://forecast.veriql.app"
+repository-code: "https://github.com/josephtossi/veriql-forecast-record"
+url: "https://forecast.veriql.app"
+keywords:
+  - forecast
+  - calibration
+  - hash chain
+  - RFC 3161
+  - time-stamp
+  - bitcoin
+  - gold
