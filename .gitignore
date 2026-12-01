@@ -1,0 +1,4 @@
+*.tsr
+cacert.pem
+tsa.crt
+__pycache__/
