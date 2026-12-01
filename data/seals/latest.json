@@ -1,0 +1,22 @@
+{
+  "api": "v1",
+  "credits": [
+    "Price data: Bitstamp",
+    "Metal prices: gold-api.com"
+  ],
+  "days": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01"
+  ],
+  "disclaimer": "Forecast, not financial advice.",
+  "format": 2,
+  "head": "e34250c3f54081f7561849ce841cfa93903f84d5e6770056078c773e7305ee9f",
+  "labels": [],
+  "sealed_at": 1796142374,
+  "seq": 21
+}

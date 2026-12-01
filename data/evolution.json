@@ -1,0 +1,333 @@
+{
+  "api": "v1",
+  "credits": [
+    "Price data: Bitstamp",
+    "Metal prices: gold-api.com"
+  ],
+  "disclaimer": "Forecast, not financial advice.",
+  "entries": [
+    {
+      "change": "Nightly check on 2026-11-29: 1 published forecast rows differ from the Python engine.",
+      "date": "2026-11-29",
+      "result": "The rows stay as they were published: a published row is never rewritten. The difference is recorded here so it can be looked into.",
+      "test": "Each night every crypto row published in the last day is recomputed in Python from the same price history and compared with the published row: the range ends, the touch chances and the status. Gold and silver rows are not part of this check."
+    },
+    {
+      "change": "Nightly check on 2026-11-28: 4 published forecast rows differ from the Python engine.",
+      "date": "2026-11-28",
+      "result": "The rows stay as they were published: a published row is never rewritten. The difference is recorded here so it can be looked into.",
+      "test": "Each night every crypto row published in the last day is recomputed in Python from the same price history and compared with the published row: the range ends, the touch chances and the status. Gold and silver rows are not part of this check."
+    },
+    {
+      "change": "Nightly check on 2026-11-26: 18 published forecast rows differ from the Python engine.",
+      "date": "2026-11-26",
+      "result": "The rows stay as they were published: a published row is never rewritten. The difference is recorded here so it can be looked into.",
+      "test": "Each night every crypto row published in the last day is recomputed in Python from the same price history and compared with the published row: the range ends, the touch chances and the status. Gold and silver rows are not part of this check."
+    },
+    {
+      "change": "lab run F1",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F1 (all 8 markets): its pre-registered trials ran once on past data and once on the held-out years. Every verdict, pass or fail, is on the lab page.",
+      "result": "30 trials written; 10 short blocks skipped; n_days 1825-16354",
+      "test": "F1 BTC,ETH,XRP,SOL,NEAR,XAU,XAG,XAUXAG history"
+    },
+    {
+      "change": "lab run F2",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F2 (gold, silver and Bitcoin): its pre-registered trials ran once on past data and once on the held-out years. Every verdict is on the lab page.",
+      "result": "3 trials written; 0 short blocks skipped; n_days 1825-16354",
+      "test": "F2 XAU,XAG,BTC history"
+    },
+    {
+      "change": "lab run F3",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F3 (the gold/silver ratio): its pre-registered trial ran once on past data and once on the held-out years. The verdict is on the lab page.",
+      "result": "1 trials written; 0 short blocks skipped; n_days 15826-15826",
+      "test": "F3 XAUXAG history"
+    },
+    {
+      "change": "lab run F4",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F4 (all 8 markets): its pre-registered trials ran once on past data and once on the held-out years. Two markets had too little history for a block and are marked cannot tell.",
+      "result": "6 trials written; 2 short blocks skipped; n_days 1064-18599",
+      "test": "F4 BTC,ETH,XRP,SOL,NEAR,XAU,XAG,XAUXAG history"
+    },
+    {
+      "change": "lab run F5",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F5 (Ether, XRP, Solana, NEAR and silver): its pre-registered trials ran once on past data and once on the held-out years. Every verdict is on the lab page.",
+      "result": "3 trials written; 2 short blocks skipped; n_days 1825-16354",
+      "test": "F5 ETH,XRP,SOL,NEAR,XAG history"
+    },
+    {
+      "change": "lab run F1",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F1 (all 8 markets): its pre-registered trials ran once on past data and once on the held-out years. Every verdict, pass or fail, is on the lab page.",
+      "result": "40 trials written; 0 short blocks skipped; n_days 1095-1216",
+      "test": "F1 BTC,ETH,XRP,SOL,NEAR,XAU,XAG,XAUXAG holdout"
+    },
+    {
+      "change": "lab run F2",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F2 (gold, silver and Bitcoin): its pre-registered trials ran once on past data and once on the held-out years. Every verdict is on the lab page.",
+      "result": "3 trials written; 0 short blocks skipped; n_days 1098-1216",
+      "test": "F2 XAU,XAG,BTC holdout"
+    },
+    {
+      "change": "lab run F3",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F3 (the gold/silver ratio): its pre-registered trial ran once on past data and once on the held-out years. The verdict is on the lab page.",
+      "result": "1 trials written; 0 short blocks skipped; n_days 1095-1095",
+      "test": "F3 XAUXAG holdout"
+    },
+    {
+      "change": "lab run F4",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F4 (all 8 markets): its pre-registered trials ran once on past data and once on the held-out years. Two markets had too little history for a block and are marked cannot tell.",
+      "result": "6 trials written; 2 short blocks skipped; n_days 1211-1211",
+      "test": "F4 BTC,ETH,XRP,SOL,NEAR,XAU,XAG,XAUXAG holdout"
+    },
+    {
+      "change": "lab run F5",
+      "date": "2026-11-25",
+      "plain": "Signals lab, family F5 (Ether, XRP, Solana, NEAR and silver): its pre-registered trials ran once on past data and once on the held-out years. Every verdict is on the lab page.",
+      "result": "5 trials written; 0 short blocks skipped; n_days 1197-1216",
+      "test": "F5 ETH,XRP,SOL,NEAR,XAG holdout"
+    },
+    {
+      "change": "gold/silver ratio short run: metals.band_path (24h spec+cs, 8h spec+cs), ewma in shadow, metal switch rule",
+      "date": "2026-11-18",
+      "plain": "The gold/silver ratio was added. Its 8h and 24h ranges use the same method as gold and silver, and other methods are scored beside it as challengers.",
+      "result": "config/live.json XAUXAG added",
+      "test": "plan docs/superpowers/plans/2026-11-18-gold-silver-ratio.md Task 2"
+    },
+    {
+      "change": "long-window test",
+      "date": "2026-11-12",
+      "plain": "Tested 7-, 30- and 90-day ranges on data they had not seen. Crypto at 7 days failed. At 30 and 90 days the test could not tell. Gold and silver at 7 days passed but are not published.",
+      "result": "crypto 7d=fail 30d=cannot_tell 90d=cannot_tell; metals 7d=pass 30d=cannot_tell 90d=cannot_tell",
+      "test": "vqf longrun-test, 7d/30d/90d out of sample (prereg docs/research/2026-11-12-longrun/prereg.md)"
+    },
+    {
+      "change": "timing test crypto",
+      "date": "2026-11-07",
+      "plain": "Tested six simple rules for when to buy or sell crypto, on data they had not seen. None showed an edge, so the page gives no buy or sell timing.",
+      "result": "no_edge",
+      "test": "vqf timing --class crypto, six rules out of sample (prereg docs/research/2026-11-05-timing-test/prereg.md)"
+    },
+    {
+      "change": "timing test metals",
+      "date": "2026-11-07",
+      "plain": "Tested six simple rules for when to buy or sell gold and silver, on data they had not seen. None showed an edge, so the page gives no buy or sell timing.",
+      "result": "no_edge",
+      "test": "vqf timing --class metals, six rules out of sample (prereg docs/research/2026-11-07-timing-metals/prereg.md)"
+    },
+    {
+      "change": "live config filled from prerequisites: actions minutes, TTM on, timing crypto no_edge, timing metals no_edge",
+      "date": "2026-11-07",
+      "plain": "The live settings were copied from the earlier test results.",
+      "result": "config/live.json updated",
+      "test": "vqf live fill-prereqs, copied from the Phase 0 outputs"
+    },
+    {
+      "change": "metals live path: 24h spec+cs, 8h spec+cs",
+      "date": "2026-11-07",
+      "plain": "The method for the gold and silver ranges (24h and 8h) was chosen from a test on past data.",
+      "result": "config/live.json updated",
+      "test": "vqf live pick-metals, from a private back-test verdict"
+    },
+    {
+      "change": "Phase 0 gate on the locked months",
+      "date": "2026-11-06",
+      "plain": "Final test on six months kept aside (May to October 2026): the ranges and the touch chances passed under the rules fixed before it ran.",
+      "result": "bands_go (holm_all) True, bands_go_spec False, touch_go True",
+      "test": "evaluate_gate G1-G4 and G6 on 2026-05-01 to 2026-11-01, setup 8f921f1730dbc266ca9f07a8435dc7420239802e33e17a99ecabf1eadd976a68; verdict variant holm_all (R80)"
+    },
+    {
+      "change": "touch chances",
+      "date": "2026-11-06",
+      "plain": "On the same six months, the touch chances matched how often levels were really touched, within 2 percentage points on average, and beat a no-skill guess.",
+      "result": "touch_go True",
+      "test": "G6 ECE <= 0.02 and BSS > 0 per horizon on 2026-05-01 to 2026-11-01, setup 8f921f1730dbc266ca9f07a8435dc7420239802e33e17a99ecabf1eadd976a68"
+    },
+    {
+      "change": "kit definitions read",
+      "date": "2026-11-05",
+      "plain": "Read how an outside forecast network scores price forecasts, so ours could be tested by the same rules.",
+      "result": "tests 4 and 5 compare against the zero forecast with |y| weights; test 6 is a base-10 log aspect ratio; n_eff = n / gt_ratio, horizon scale sqrt(max(1, minutes / 20)); price topics are scored as ln(price / p0); block time 7.6770 s",
+      "test": "read the Allora forge builder kit evaluator (commit 7cd2c04) in full and wrote docs/research/kit-definitions.md; measured the testnet block time over 10,000 blocks"
+    },
+    {
+      "change": "direction track dropped (kill test 1)",
+      "date": "2026-11-05",
+      "plain": "Tested whether the direction of the next move, up or down, can be forecast. None of the methods tested beat a forecast of no change, so we publish no up-or-down calls.",
+      "result": "no topic survives: no model passes tests 4 and 5 at either ratio, pooled, in any single year, or in the last two pre-lock years. LightGBM direction accuracy is 50.6-53.2% and Pearson r 0.008-0.037, but its WRMSE and WCZAR improvements are -1.4% to -3.5% at -0.4. Sizing: test 6 is log10(sd(pred)/sd(true)), so the forecast scale is k = 10^ratio (0.398 at -0.4, 0.316 at -0.5), not the spec k/2 reading; at that size a forecast beats zero on the |y|-weighted error only if 2E[|y| y yhat] > E[|y| yhat^2], about rho > k/4 for Gaussian returns (k/8 for t4), far above the measured rho. n_eff = n / gt_ratio as the kit defines it, so each topic has about 800-7,900 effective outcomes, not its 150,000-850,000 scored rows. Per the spec, v1 drops the direction models, the lean, the hosting spike, the wallet and Forge; Phase 0 carries on with bands and touch chances.",
+      "test": "vqf killtest1 --block-time-s 7.6770261109301 on the 10 mirror topics, pre-lock years only (to 2026-05-01Z; SOL and NEAR from their first full year): naive majority, naive last-move and LightGBM (8 past-only features, 365-day training, 30-day refit, purged training rows), each sized on its own training fold to kit log aspect ratio -0.4 and -0.5"
+    },
+    {
+      "change": "near_rv_k = 30",
+      "date": "2026-11-05",
+      "plain": "For NEAR, price swings are measured from 30-minute moves. Shorter moves overstated them.",
+      "result": "{\"inventory_checked\":true,\"measured\":true,\"near_k\":30,\"near_scored_rows\":{\"24h\":0,\"8h\":0},\"near_status\":\"beta, no pre-lock record\",\"ratios\":{\"15\":1.1835395716004555,\"30\":1.1029039477953666}}",
+      "test": "mean RV_k / mean RV_60 on NEAR's pre-lock 24h windows, first k with |ratio - 1| < 0.10"
+    },
+    {
+      "change": "har24_window_days = 1095, har8_window_days = 365",
+      "date": "2026-11-05",
+      "plain": "The 24h ranges learn from the last 3 years; a longer history was not clearly better. The 8h ranges learn from the last year, which beat two years on past data.",
+      "result": "{\"24h\":{\"candidates\":[913,1095,1461],\"choice\":1095,\"default\":1095,\"n_rows\":7954,\"pooled_qlike\":{\"1095\":0.31593736664645866,\"1461\":0.31541270223163975,\"913\":0.31543699339430153},\"winner\":1461,\"winner_vs_default\":{\"a\":\"1461\",\"a_better\":false,\"b\":\"1095\",\"mean_diff\":-0.000497948738637233,\"n_days\":2426,\"n_rows\":7954,\"score_a\":0.31541270223163975,\"score_b\":0.31593736664645866,\"t\":0.4392230634293093}},\"8h\":{\"candidates\":[365,730],\"choice\":365,\"default\":730,\"n_rows\":22742,\"pooled_qlike\":{\"365\":0.33497052298319274,\"730\":0.33827408222223276},\"winner\":365,\"winner_vs_default\":{\"a\":\"365\",\"a_better\":true,\"b\":\"730\",\"mean_diff\":-0.0030105339609728735,\"n_days\":2397,\"n_rows\":22742,\"score_a\":0.33497052298319274,\"score_b\":0.33827408222223276,\"t\":2.1855755482432926}},\"note\":\"the HAR window also sets GARCH's window (R53), so the blend judges both\"}",
+      "test": "pooled GATED blend QLIKE across candidate windows; the winner replaces the default at t >= 2; matched rows, DM t (lag 7 days) on daily means, pre-lock"
+    },
+    {
+      "change": "weekend_flag = True (kept)",
+      "date": "2026-11-05",
+      "plain": "The ranges treat weekends differently from weekdays. On past data this made them clearly more accurate for both windows.",
+      "result": "{\"24h\":{\"a\":\"C\",\"a_better\":true,\"b\":\"I\",\"mean_diff\":-0.008747036412067298,\"n_days\":2426,\"n_rows\":7954,\"score_a\":0.31593736664645866,\"score_b\":0.3251784553436042,\"t\":8.533378041185431},\"8h\":{\"a\":\"C\",\"a_better\":true,\"b\":\"I\",\"harm\":false,\"mean_diff\":-0.0035545966117800213,\"n_days\":2397,\"n_rows\":23012,\"score_a\":0.33457582538371,\"score_b\":0.33821395203242016,\"t\":6.135539296110396},\"adopted\":true}",
+      "test": "pooled GATED blend QLIKE, challenger at t >= 2 at 24h, no clear harm at 8h; matched rows, DM t (lag 7 days) on daily means, pre-lock"
+    },
+    {
+      "change": "direct_8h = True (8h main member har_pooled)",
+      "date": "2026-11-05",
+      "plain": "The 8h ranges are forecast for 8 hours directly, instead of being cut from the 24h forecast. On past data this was clearly more accurate.",
+      "result": "{\"8h\":{\"a\":\"har_pooled\",\"a_better\":true,\"b\":\"har_split\",\"mean_diff\":-0.06910143381165602,\"n_days\":2716,\"n_rows\":26948,\"score_a\":0.32068981744826974,\"score_b\":0.3893099742853369,\"t\":6.764030143472531},\"adopted\":true,\"main_8h\":\"har_pooled\",\"members_8h\":[\"har_pooled\",\"har_asset\",\"ewma\",\"garch\"]}",
+      "test": "pooled GATED 8h QLIKE of har_pooled against har_split in one run, t >= 2; matched rows, DM t (lag 7 days) on daily means, pre-lock"
+    },
+    {
+      "change": "btc_input = False (left out)",
+      "date": "2026-11-05",
+      "plain": "Tested using Bitcoin's own swings as an extra input. It did not help, so it was left out.",
+      "result": "{\"24h\":{\"a\":\"C\",\"a_better\":false,\"b\":\"I\",\"mean_diff\":7.536279814449142e-05,\"n_days\":2426,\"n_rows\":7954,\"score_a\":0.315954481697403,\"score_b\":0.31593736664645866,\"t\":-0.4854197238008889},\"8h\":{\"a\":\"C\",\"a_better\":false,\"b\":\"I\",\"harm\":false,\"mean_diff\":1.2118657508045814e-05,\"n_days\":2397,\"n_rows\":23012,\"score_a\":0.33455497264043366,\"score_b\":0.33457582538371,\"t\":-0.07413511932663329},\"adopted\":false}",
+      "test": "pooled GATED blend QLIKE, challenger at t >= 2 at 24h, no clear harm at 8h; matched rows, DM t (lag 7 days) on daily means, pre-lock"
+    },
+    {
+      "change": "semivar = False (left out)",
+      "date": "2026-11-05",
+      "plain": "Tested splitting past swings into rises and falls. It did not clearly help, so it was left out.",
+      "result": "{\"24h\":{\"a\":\"C\",\"a_better\":false,\"b\":\"I\",\"mean_diff\":-4.305697547789929e-05,\"n_days\":2426,\"n_rows\":7954,\"score_a\":0.31593212882226956,\"score_b\":0.31593736664645866,\"t\":0.21777156388181107},\"8h\":{\"a\":\"C\",\"a_better\":false,\"b\":\"I\",\"harm\":false,\"mean_diff\":-0.0004881023737609917,\"n_days\":2397,\"n_rows\":23012,\"score_a\":0.3340261784575917,\"score_b\":0.33457582538371,\"t\":1.6812989738030897},\"adopted\":false}",
+      "test": "pooled GATED blend QLIKE, challenger at t >= 2 at 24h, no clear harm at 8h; matched rows, DM t (lag 7 days) on daily means, pre-lock"
+    },
+    {
+      "change": "weights = inv_qlike_365 (adopted)",
+      "date": "2026-11-05",
+      "plain": "The model's parts are weighted by how accurate each was over the last year. On past data this was clearly more accurate.",
+      "result": "{\"24h\":{\"a\":\"C\",\"a_better\":true,\"b\":\"I\",\"mean_diff\":-0.007944714074811595,\"n_days\":2426,\"n_rows\":7954,\"score_a\":0.307962568184337,\"score_b\":0.31593736664645866,\"t\":6.804381166881432},\"8h\":{\"a\":\"C\",\"a_better\":true,\"b\":\"I\",\"harm\":false,\"mean_diff\":-0.010876535804548967,\"n_days\":2397,\"n_rows\":23012,\"score_a\":0.32327150453595604,\"score_b\":0.33457582538371,\"t\":9.430647578377398},\"adopted\":true}",
+      "test": "pooled GATED blend QLIKE, challenger at t >= 2 at 24h, no clear harm at 8h; matched rows, DM t (lag 7 days) on daily means, pre-lock"
+    },
+    {
+      "change": "touch_method = table, touch_by_direction = True",
+      "date": "2026-11-05",
+      "plain": "Touch chances come from a table of how often past prices really touched each level, kept separately for rises and falls. On past data this matched reality more closely than a textbook formula.",
+      "result": "{\"scores\":{\"24h\":{\"reflect_normal\":{\"bss\":0.06121559736048687,\"ece\":0.04540736191753937,\"n\":83448},\"table\":{\"bss\":0.08248565928091023,\"ece\":0.005418072793966595,\"n\":83448},\"table_pooled\":{\"bss\":0.0825116536204541,\"ece\":0.005771779116213792,\"n\":83448}},\"8h\":{\"reflect_normal\":{\"bss\":0.08882558954527109,\"ece\":0.03139563489933106,\"n\":240144},\"table\":{\"bss\":0.10797170345691287,\"ece\":0.003732976599495016,\"n\":240144},\"table_pooled\":{\"bss\":0.10773640643667393,\"ece\":0.0038910930163639614,\"n\":240144}}},\"touch_by_direction_used\":true}",
+      "test": "pooled GATED touch ECE and BSS, crypto ladder, both sides, both horizons: table against reflect_normal, then the pooled-direction table against the by-direction table"
+    },
+    {
+      "change": "calendar_flags = False (dropped)",
+      "date": "2026-11-05",
+      "plain": "Tested adding calendar markers to the model. They made the 8h ranges more accurate but the 24h ranges slightly worse, and the rule kept them only if both windows improved, so they were dropped.",
+      "result": "{\"24h\":{\"qlike\":{\"a\":\"on\",\"a_better\":false,\"b\":\"off\",\"mean_diff\":0.00046381959541379045,\"n_days\":2426,\"n_rows\":7954,\"score_a\":0.3084614683734005,\"score_b\":0.307962568184337,\"t\":-2.1518658082880644},\"winkler90_raw\":{\"a\":\"on\",\"a_better\":false,\"b\":\"off\",\"mean_diff\":5.846565703611972e-06,\"n_days\":2426,\"n_rows\":7954,\"score_a\":0.18473281422056634,\"score_b\":0.1847222945265541,\"t\":-0.12739775810769854}},\"8h\":{\"qlike\":{\"a\":\"on\",\"a_better\":true,\"b\":\"off\",\"mean_diff\":-0.0021195083929085776,\"n_days\":2397,\"n_rows\":23012,\"score_a\":0.3211499990922441,\"score_b\":0.32327150453595604,\"t\":3.575904205957755},\"winkler90_raw\":{\"a\":\"on\",\"a_better\":true,\"b\":\"off\",\"mean_diff\":-0.00016526629358870544,\"n_days\":2397,\"n_rows\":23012,\"score_a\":0.09761127743369159,\"score_b\":0.09777585593149739,\"t\":3.9672166334718884}},\"kept\":false}",
+      "test": "pooled GATED pre-conformal Winkler 90 and blend QLIKE with and without the flags, both lower at both horizons (means); matched rows, DM t (lag 7 days) on daily means, pre-lock"
+    },
+    {
+      "change": "members_24h = ['har_pooled'], members_8h = ['har_pooled']",
+      "date": "2026-11-05",
+      "plain": "Four models were compared, and one was clearly the most accurate, so the ranges use that one alone.",
+      "result": "{\"24h\":{\"candidates\":[\"har_pooled\",\"har_asset\",\"ewma\",\"garch\"],\"kept\":[\"har_pooled\"],\"n_days\":2426,\"n_rows\":7954,\"pooled_qlike\":{\"ewma\":0.4386309711019163,\"garch\":0.3837429126989076,\"har_asset\":0.31429264886083286,\"har_pooled\":0.2891282539801671}},\"8h\":{\"candidates\":[\"har_pooled\",\"har_asset\",\"ewma\",\"garch\"],\"kept\":[\"har_pooled\"],\"n_days\":2397,\"n_rows\":23012,\"pooled_qlike\":{\"ewma\":0.5147623272822575,\"garch\":0.40797218743432334,\"har_asset\":0.31403456210700914,\"har_pooled\":0.3052971352027335}}}",
+      "test": "model confidence set (size 0.10, R method, stationary bootstrap, seed 0) on daily mean member QLIKE, GATED rv_ok rows, pre-lock"
+    },
+    {
+      "change": "eta_24h = 0.01, eta_8h = 0.01; queued challenger: SF-OGD with decayed G",
+      "date": "2026-11-05",
+      "plain": "The ranges correct themselves slowly after misses, by the smallest step tested. On past data they held about 90% and 80% for both windows, and the 90% range held 87% to 91% of the time in four market shocks. A faster method waits as a challenger.",
+      "result": "{\"24h\":{\"chosen\":0.01,\"grid\":[0.01,0.02,0.05,0.1,0.2],\"n_rows\":9054,\"per_eta\":{\"0.01\":{\"cov80\":0.792909211398277,\"cov90\":0.8952948972829688,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.9055555555555556,\"n\":180},\"2021-05\":{\"cov90\":0.8944444444444445,\"n\":180},\"2022-06\":{\"cov90\":0.9055555555555556,\"n\":180},\"2022-11\":{\"cov90\":0.8833333333333333,\"n\":180}},\"t_vs_ref\":1.2244968360217867,\"winkler90\":0.18705893955223252},\"0.02\":{\"cov80\":0.7934614535012149,\"cov90\":0.8946322067594433,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.9111111111111111,\"n\":180},\"2021-05\":{\"cov90\":0.8888888888888888,\"n\":180},\"2022-06\":{\"cov90\":0.9055555555555556,\"n\":180},\"2022-11\":{\"cov90\":0.8833333333333333,\"n\":180}},\"t_vs_ref\":1.3722520546216896,\"winkler90\":0.1871089499918251},\"0.05\":{\"cov80\":0.7956704219129667,\"cov90\":0.8933068257123923,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.9111111111111111,\"n\":180},\"2021-05\":{\"cov90\":0.8777777777777778,\"n\":180},\"2022-06\":{\"cov90\":0.9,\"n\":180},\"2022-11\":{\"cov90\":0.8833333333333333,\"n\":180}},\"t_vs_ref\":null,\"winkler90\":0.18727657763474537},\"0.1\":{\"cov80\":0.7971062513806052,\"cov90\":0.894190413077093,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.9055555555555556,\"n\":180},\"2021-05\":{\"cov90\":0.8777777777777778,\"n\":180},\"2022-06\":{\"cov90\":0.9111111111111111,\"n\":180},\"2022-11\":{\"cov90\":0.8833333333333333,\"n\":180}},\"t_vs_ref\":-0.77074405027284,\"winkler90\":0.18739743472403855},\"0.2\":{\"cov80\":0.7986525292688315,\"cov90\":0.8965098299094323,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.9,\"n\":180},\"2021-05\":{\"cov90\":0.8888888888888888,\"n\":180},\"2022-06\":{\"cov90\":0.9166666666666666,\"n\":180},\"2022-11\":{\"cov90\":0.8888888888888888,\"n\":180}},\"t_vs_ref\":-1.013540817847649,\"winkler90\":0.18766213819445762}},\"ref\":0.05},\"8h\":{\"chosen\":0.01,\"grid\":[0.01,0.02,0.05,0.1,0.2],\"n_rows\":27442,\"per_eta\":{\"0.01\":{\"cov80\":0.7895561547992129,\"cov90\":0.8955979884848043,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.8740740740740741,\"n\":540},\"2021-05\":{\"cov90\":0.8814814814814815,\"n\":540},\"2022-06\":{\"cov90\":0.9055555555555556,\"n\":540},\"2022-11\":{\"cov90\":0.8944444444444445,\"n\":540}},\"t_vs_ref\":0.409240864633241,\"winkler90\":0.09994537515269195},\"0.02\":{\"cov80\":0.7895561547992129,\"cov90\":0.8952700240507252,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.8722222222222222,\"n\":540},\"2021-05\":{\"cov90\":0.8796296296296297,\"n\":540},\"2022-06\":{\"cov90\":0.9055555555555556,\"n\":540},\"2022-11\":{\"cov90\":0.8944444444444445,\"n\":540}},\"t_vs_ref\":0.48612661543556734,\"winkler90\":0.09994728788819028},\"0.05\":{\"cov80\":0.7931273230814081,\"cov90\":0.8955979884848043,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.8685185185185185,\"n\":540},\"2021-05\":{\"cov90\":0.8722222222222222,\"n\":540},\"2022-06\":{\"cov90\":0.9092592592592592,\"n\":540},\"2022-11\":{\"cov90\":0.8944444444444445,\"n\":540}},\"t_vs_ref\":null,\"winkler90\":0.09996943707307503},\"0.1\":{\"cov80\":0.7966256103782523,\"cov90\":0.8969462867137964,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.8703703703703703,\"n\":540},\"2021-05\":{\"cov90\":0.8796296296296297,\"n\":540},\"2022-06\":{\"cov90\":0.9111111111111111,\"n\":540},\"2022-11\":{\"cov90\":0.9018518518518519,\"n\":540}},\"t_vs_ref\":-0.7107318362485507,\"winkler90\":0.10000760497572543},\"0.2\":{\"cov80\":0.7984476350120253,\"cov90\":0.8984403469134903,\"shock_cov90\":{\"2020-03\":{\"cov90\":0.8740740740740741,\"n\":540},\"2021-05\":{\"cov90\":0.8888888888888888,\"n\":540},\"2022-06\":{\"cov90\":0.912962962962963,\"n\":540},\"2022-11\":{\"cov90\":0.9018518518518519,\"n\":540}},\"t_vs_ref\":-0.8494231856375256,\"winkler90\":0.10006733745320388}},\"ref\":0.05}}",
+      "test": "pooled GATED post-conformal Winkler 90 across the eta grid, rows matched across the grid; GATED 90% coverage in the 60 days after each pre-lock shock start, reported only"
+    }
+  ],
+  "generated_at": 1796140542,
+  "labels": [],
+  "self_correction": [
+    {
+      "asset": "BTC",
+      "checks": 2930,
+      "horizon": "24h",
+      "ratio": 1.000595515278787
+    },
+    {
+      "asset": "BTC",
+      "checks": 8910,
+      "horizon": "8h",
+      "ratio": 0.9949254192457327
+    },
+    {
+      "asset": "ETH",
+      "checks": 2930,
+      "horizon": "24h",
+      "ratio": 0.9956679144980437
+    },
+    {
+      "asset": "ETH",
+      "checks": 8910,
+      "horizon": "8h",
+      "ratio": 0.9950050299907454
+    },
+    {
+      "asset": "XRP",
+      "checks": 2930,
+      "horizon": "24h",
+      "ratio": 0.9929523030634149
+    },
+    {
+      "asset": "XRP",
+      "checks": 8910,
+      "horizon": "8h",
+      "ratio": 0.9959024374791703
+    },
+    {
+      "asset": "SOL",
+      "checks": 1120,
+      "horizon": "24h",
+      "ratio": 1.007086779748284
+    },
+    {
+      "asset": "SOL",
+      "checks": 3280,
+      "horizon": "8h",
+      "ratio": 1.0227530184071378
+    },
+    {
+      "asset": "NEAR",
+      "checks": 0,
+      "horizon": "24h",
+      "ratio": null
+    },
+    {
+      "asset": "NEAR",
+      "checks": 0,
+      "horizon": "8h",
+      "ratio": null
+    },
+    {
+      "asset": "XAU",
+      "checks": 0,
+      "horizon": "24h",
+      "ratio": null
+    },
+    {
+      "asset": "XAU",
+      "checks": 0,
+      "horizon": "8h",
+      "ratio": null
+    },
+    {
+      "asset": "XAG",
+      "checks": 0,
+      "horizon": "24h",
+      "ratio": null
+    },
+    {
+      "asset": "XAG",
+      "checks": 0,
+      "horizon": "8h",
+      "ratio": null
+    }
+  ]
+}
