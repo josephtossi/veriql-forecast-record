@@ -1,0 +1,43 @@
+name: mirror
+
+on:
+  schedule:
+    - cron: "50 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch and check the record
+        id: mirror
+        continue-on-error: true
+        run: python3 -I scripts/mirror.py
+
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git commit -m "record: copy as of $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
+      - name: Fail when the record changed or the chain broke
+        if: steps.mirror.outcome == 'failure'
+        run: |
+          echo "mirror.py reported a problem; see the 'Fetch and check the record' step"
+          exit 1
