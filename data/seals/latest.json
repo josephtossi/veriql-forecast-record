@@ -12,12 +12,13 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "disclaimer": "Forecast, not financial advice.",
   "format": 2,
-  "head": "f49ce90a82d67f740fd7086462f5759badc6422789ee811053c594396e8913ae",
+  "head": "3f7ad8591e5bfc9369944bf657cade4e341f181d7f654f3812d6c6b7cadfe784",
   "labels": [],
-  "sealed_at": 1796199984,
-  "seq": 23
+  "sealed_at": 1796315175,
+  "seq": 27
 }
