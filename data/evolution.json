@@ -242,62 +242,62 @@
       "test": "pooled GATED post-conformal Winkler 90 across the eta grid, rows matched across the grid; GATED 90% coverage in the 60 days after each pre-lock shock start, reported only"
     }
   ],
-  "generated_at": 1796257732,
+  "generated_at": 1796346019,
   "labels": [],
   "self_correction": [
     {
       "asset": "BTC",
-      "checks": 2932,
+      "checks": 2933,
       "horizon": "24h",
-      "ratio": 1.000544800104773
+      "ratio": 1.0007718436290949
     },
     {
       "asset": "BTC",
-      "checks": 8916,
+      "checks": 8919,
       "horizon": "8h",
-      "ratio": 0.9948328256261505
+      "ratio": 0.9949422598996176
     },
     {
       "asset": "ETH",
-      "checks": 2932,
+      "checks": 2933,
       "horizon": "24h",
-      "ratio": 0.995620426830866
+      "ratio": 0.9955966833050042
     },
     {
       "asset": "ETH",
-      "checks": 8916,
+      "checks": 8919,
       "horizon": "8h",
-      "ratio": 0.9949125685197718
+      "ratio": 0.995029755207931
     },
     {
       "asset": "XRP",
-      "checks": 2932,
+      "checks": 2933,
       "horizon": "24h",
-      "ratio": 0.9927554304775482
+      "ratio": 0.9930316256714143
     },
     {
       "asset": "XRP",
-      "checks": 8916,
+      "checks": 8919,
       "horizon": "8h",
-      "ratio": 0.995798046439204
+      "ratio": 0.9960813903045176
     },
     {
       "asset": "SOL",
-      "checks": 1122,
+      "checks": 1123,
       "horizon": "24h",
-      "ratio": 1.00699989167426
+      "ratio": 1.006956448974299
     },
     {
       "asset": "SOL",
-      "checks": 3286,
+      "checks": 3289,
       "horizon": "8h",
-      "ratio": 1.0226592327224924
+      "ratio": 1.0227692572212135
     },
     {
       "asset": "NEAR",
-      "checks": 0,
+      "checks": 1,
       "horizon": "24h",
-      "ratio": 1
+      "ratio": 1.001778915485496
     },
     {
       "asset": "NEAR",
