@@ -7,6 +7,12 @@
   "disclaimer": "Forecast, not financial advice.",
   "entries": [
     {
+      "change": "Nightly check on 2026-12-06: 5 published forecast rows differ from the Python engine.",
+      "date": "2026-12-06",
+      "result": "The rows stay as they were published: a published row is never rewritten. The difference is recorded here so it can be looked into.",
+      "test": "Each night every crypto row published in the last day is recomputed in Python from the same price history and compared with the published row: the range ends, the touch chances and the status. Gold and silver rows are not part of this check."
+    },
+    {
       "change": "Nightly check on 2026-11-29: 1 published forecast rows differ from the Python engine.",
       "date": "2026-11-29",
       "result": "The rows stay as they were published: a published row is never rewritten. The difference is recorded here so it can be looked into.",
@@ -242,92 +248,104 @@
       "test": "pooled GATED post-conformal Winkler 90 across the eta grid, rows matched across the grid; GATED 90% coverage in the 60 days after each pre-lock shock start, reported only"
     }
   ],
-  "generated_at": 1796430528,
+  "generated_at": 1796516880,
   "labels": [],
   "self_correction": [
     {
       "asset": "BTC",
-      "checks": 2934,
+      "checks": 2935,
       "horizon": "24h",
-      "ratio": 1.0009974517840639
+      "ratio": 1.0009722518310804
     },
     {
       "asset": "BTC",
-      "checks": 8922,
+      "checks": 8925,
       "horizon": "8h",
-      "ratio": 0.9950219277276015
+      "ratio": 0.9949400314424491
     },
     {
       "asset": "ETH",
-      "checks": 2934,
+      "checks": 2935,
       "horizon": "24h",
-      "ratio": 0.9958235808099228
+      "ratio": 0.9957999606885977
     },
     {
       "asset": "ETH",
-      "checks": 8922,
+      "checks": 8925,
       "horizon": "8h",
-      "ratio": 0.9951366905317114
+      "ratio": 0.9952616155801041
     },
     {
       "asset": "XRP",
-      "checks": 2934,
+      "checks": 2935,
       "horizon": "24h",
-      "ratio": 0.9933239913055661
+      "ratio": 0.993295717622921
     },
     {
       "asset": "XRP",
-      "checks": 8922,
+      "checks": 8925,
       "horizon": "8h",
-      "ratio": 0.9962027955846099
+      "ratio": 0.9961545156645685
     },
     {
       "asset": "SOL",
-      "checks": 1124,
+      "checks": 1125,
       "horizon": "24h",
-      "ratio": 1.0072942560178488
+      "ratio": 1.0072511179900865
     },
     {
       "asset": "SOL",
-      "checks": 3292,
+      "checks": 3295,
       "horizon": "8h",
-      "ratio": 1.022786467001335
+      "ratio": 1.0226727142344625
     },
     {
       "asset": "NEAR",
-      "checks": 2,
+      "checks": 1264,
       "horizon": "24h",
-      "ratio": 1.0033985859921704
+      "ratio": 1.0025892318993246
     },
     {
       "asset": "NEAR",
-      "checks": 0,
+      "checks": 3816,
       "horizon": "8h",
-      "ratio": null
+      "ratio": 1.013574147456639
     },
     {
       "asset": "XAU",
       "checks": 0,
       "horizon": "24h",
-      "ratio": null
+      "ratio": 0.9990022871881601
     },
     {
       "asset": "XAU",
       "checks": 0,
       "horizon": "8h",
-      "ratio": null
+      "ratio": 1.0060034111630147
     },
     {
       "asset": "XAG",
       "checks": 0,
       "horizon": "24h",
-      "ratio": null
+      "ratio": 0.9990022871881602
     },
     {
       "asset": "XAG",
       "checks": 0,
       "horizon": "8h",
-      "ratio": null
+      "ratio": 1.0046422724346726
+    },
+    {
+      "asset": "XAUXAG",
+      "checks": 0,
+      "horizon": "24h",
+      "ratio": 0.99900228718816
+    },
+    {
+      "asset": "XAUXAG",
+      "checks": 0,
+      "horizon": "8h",
+      "ratio": 1.00758805930513
     }
   ]
 }
