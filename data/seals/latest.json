@@ -16,12 +16,13 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "disclaimer": "Forecast, not financial advice.",
   "format": 2,
-  "head": "0d4ebae5b31b2a0467bf8e846c9b6ae4eece317fbbe4ae0e1374ab094ea2b33f",
+  "head": "c7020dcc06ab2b6112ba7d556ee33dbb1d06bdd71cb5ad87ac11e6e21c561a75",
   "labels": [],
-  "sealed_at": 1796574315,
-  "seq": 36
+  "sealed_at": 1796631974,
+  "seq": 38
 }

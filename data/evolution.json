@@ -248,68 +248,68 @@
       "test": "pooled GATED post-conformal Winkler 90 across the eta grid, rows matched across the grid; GATED 90% coverage in the 60 days after each pre-lock shock start, reported only"
     }
   ],
-  "generated_at": 1796541576,
+  "generated_at": 1796630059,
   "labels": [],
   "self_correction": [
     {
       "asset": "BTC",
-      "checks": 2935,
+      "checks": 2936,
       "horizon": "24h",
-      "ratio": 1.0009722518310804
+      "ratio": 1.0009470520930925
     },
     {
       "asset": "BTC",
-      "checks": 8925,
+      "checks": 8928,
       "horizon": "8h",
-      "ratio": 0.9949400314424489
+      "ratio": 0.9950790642426357
     },
     {
       "asset": "ETH",
-      "checks": 2935,
+      "checks": 2936,
       "horizon": "24h",
-      "ratio": 0.9957999606885976
+      "ratio": 0.9957763407707368
     },
     {
       "asset": "ETH",
-      "checks": 8925,
+      "checks": 8928,
       "horizon": "8h",
-      "ratio": 0.9952616155801041
+      "ratio": 0.9953814507346125
     },
     {
       "asset": "XRP",
-      "checks": 2935,
+      "checks": 2936,
       "horizon": "24h",
-      "ratio": 0.993295717622921
+      "ratio": 0.9932674441875865
     },
     {
       "asset": "XRP",
-      "checks": 8925,
+      "checks": 8928,
       "horizon": "8h",
-      "ratio": 0.9961545156645685
+      "ratio": 0.9961062361538826
     },
     {
       "asset": "SOL",
-      "checks": 1125,
+      "checks": 1126,
       "horizon": "24h",
-      "ratio": 1.0072511179900865
+      "ratio": 1.0072079808427155
     },
     {
       "asset": "SOL",
-      "checks": 3295,
+      "checks": 3298,
       "horizon": "8h",
-      "ratio": 1.0226727142344627
+      "ratio": 1.0226018012857603
     },
     {
       "asset": "NEAR",
-      "checks": 1264,
+      "checks": 1265,
       "horizon": "24h",
-      "ratio": 1.0025892318993246
+      "ratio": 1.0025516533154935
     },
     {
       "asset": "NEAR",
-      "checks": 3816,
+      "checks": 3819,
       "horizon": "8h",
-      "ratio": 1.013574147456639
+      "ratio": 1.0135083158732707
     },
     {
       "asset": "XAU",
