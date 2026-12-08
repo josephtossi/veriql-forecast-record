@@ -67,3 +67,7 @@ How a row becomes a leaf and how leaves become a head is in [How to check the re
 Price data: Bitstamp. Metal prices: gold-api.com.
 
 Forecast, not financial advice.
+
+## Use the ranges in a trading bot
+
+[`integrations/`](integrations/) holds a Hummingbot grid controller, a Freqtrade example strategy and a small Python client that read the live ranges and touch chances once per forecast window. Live calls need an API key or pay per call in USDC (x402); setup and prices are in [`integrations/README.md`](integrations/README.md). Ranges and chances are statistical and can miss; check them against this record first.
