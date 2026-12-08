@@ -6,86 +6,86 @@
         "N": 330,
         "T1": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T2": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T3": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T4": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T5": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T6": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "backtest": {
           "80": {
-            "dq_p": 0.014833714488890442,
+            "dq_p": 0.013456267231912284,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.37182411788912995
+                "e": 0.33564145349197333
               },
               "lo": {
                 "alarm": false,
-                "e": 2.058862338777724
+                "e": 1.7012527448201376
               }
             },
-            "kupiec_p": 0.2089171935379926
+            "kupiec_p": 0.27951220700416934
           },
           "90": {
-            "dq_p": 0.009744453299872105,
+            "dq_p": 0.009325480444513916,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.34581187703629734
+                "e": 0.32633684580845757
               },
               "lo": {
                 "alarm": false,
-                "e": 2.2449524841163933
+                "e": 1.9638388048525441
               }
             },
-            "kupiec_p": 0.4110489376828138
+            "kupiec_p": 0.477712140062702
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 7,
+          "count": 8,
           "range": [
-            6,
-            11
+            7,
+            12
           ],
-          "share": 0.6363636363636364
+          "share": 0.6666666666666666
         },
         "held90": {
-          "count": 9,
+          "count": 10,
           "range": [
             8,
-            11
+            12
           ],
-          "share": 0.8181818181818182
+          "share": 0.8333333333333334
         },
         "misses": {
           "80": {
@@ -97,9 +97,9 @@
             "lo": 2
           }
         },
-        "n": 11,
+        "n": 12,
         "stale_hidden": 0,
-        "stale_share": 0.2727272727272727,
+        "stale_share": 0.25,
         "thirds": {
           "calm": {
             "held80": 0.75,
@@ -132,8 +132,8 @@
             "n": 4
           },
           "wild": {
-            "held80": 0,
-            "held90": 0.6666666666666666,
+            "held80": 0.25,
+            "held90": 0.75,
             "misses": {
               "80": {
                 "hi": 1,
@@ -144,18 +144,18 @@
                 "lo": 1
               }
             },
-            "n": 3
+            "n": 4
           }
         },
         "touch_bins": [
           {
-            "checks": 47,
+            "checks": 49,
             "happened": 5,
             "p_hi": 0.1,
             "p_lo": 0
           },
           {
-            "checks": 17,
+            "checks": 19,
             "happened": 2,
             "p_hi": 0.2,
             "p_lo": 0.1
@@ -167,8 +167,8 @@
             "p_lo": 0.2
           },
           {
-            "checks": 12,
-            "happened": 2,
+            "checks": 14,
+            "happened": 3,
             "p_hi": 0.4,
             "p_lo": 0.3
           },
@@ -179,14 +179,14 @@
             "p_lo": 0.4
           },
           {
-            "checks": 6,
-            "happened": 3,
+            "checks": 8,
+            "happened": 4,
             "p_hi": 0.6,
             "p_lo": 0.5
           },
           {
-            "checks": 10,
-            "happened": 7,
+            "checks": 12,
+            "happened": 8,
             "p_hi": 0.7,
             "p_lo": 0.6
           },
@@ -197,8 +197,8 @@
             "p_lo": 0.7
           },
           {
-            "checks": 4,
-            "happened": 3,
+            "checks": 6,
+            "happened": 5,
             "p_hi": 0.9,
             "p_lo": 0.8
           },
@@ -210,23 +210,23 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
-            "ewma": 0.26166671003415387,
-            "main": 0.2510374952594681,
-            "naive": 0.2704881536534926,
-            "ratio_ewma": 0.9593788037717966,
-            "ratio_naive": 0.9280905350888614
+            "ewma": 0.24984993991413737,
+            "main": 0.2414819146089353,
+            "naive": 0.2567929853536396,
+            "ratio_ewma": 0.9665077954068039,
+            "ratio_naive": 0.9403758217008193
           },
           "90": {
-            "ewma": 0.3944361335293877,
-            "main": 0.3582177197248572,
-            "naive": 0.44876046335735453,
-            "ratio_ewma": 0.9081767345185884,
-            "ratio_naive": 0.7982381447886223
+            "ewma": 0.3763130818948164,
+            "main": 0.34460212943300056,
+            "naive": 0.4226182145424464,
+            "ratio_ewma": 0.9157325270167478,
+            "ratio_naive": 0.8153981952862324
           }
         }
       },
@@ -234,86 +234,86 @@
         "N": 990,
         "T1": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T2": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T3": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T4": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T5": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T6": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "backtest": {
           "80": {
-            "dq_p": 0.16385912922992762,
+            "dq_p": 0.4859532072912093,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.29190092055147726
+                "e": 0.23329051815608734
               },
               "lo": {
                 "alarm": false,
-                "e": 0.5277867618647129
+                "e": 0.41078637197094725
               }
             },
-            "kupiec_p": 0.41303586367217904
+            "kupiec_p": 0.5783800915368815
           },
           "90": {
-            "dq_p": 0.16371469482526876,
+            "dq_p": 0.16754117232747512,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.20953217893827392
+                "e": 0.18607557125113816
               },
               "lo": {
                 "alarm": false,
-                "e": 0.3835497741041386
+                "e": 0.33427552562010504
               }
             },
-            "kupiec_p": 0.7732845974547446
+            "kupiec_p": 0.6545299765320384
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 26,
+          "count": 29,
           "range": [
-            23,
-            32
-          ],
-          "share": 0.7428571428571429
-        },
-        "held90": {
-          "count": 32,
-          "range": [
-            28,
+            25,
             35
           ],
-          "share": 0.9142857142857143
+          "share": 0.7631578947368421
+        },
+        "held90": {
+          "count": 35,
+          "range": [
+            30,
+            37
+          ],
+          "share": 0.9210526315789473
         },
         "misses": {
           "80": {
@@ -325,22 +325,22 @@
             "lo": 2
           }
         },
-        "n": 35,
-        "now_e": 1.0240539866423175,
-        "now_held80": 0.7292929292929293,
-        "now_held90": 0.8505050505050505,
+        "n": 38,
+        "now_e": 1.0002208584105383,
+        "now_held80": 0.7425925925925926,
+        "now_held90": 0.8611111111111112,
         "now_history_held80": 0.7965657918772453,
         "now_history_held90": 0.8912500761127686,
         "now_history_windows": 1095,
         "now_off": null,
         "now_skipped": 3,
-        "now_windows": 33,
+        "now_windows": 36,
         "stale_hidden": 0,
-        "stale_share": 0.11428571428571428,
+        "stale_share": 0.10526315789473684,
         "thirds": {
           "calm": {
-            "held80": 0.75,
-            "held90": 0.9166666666666666,
+            "held80": 0.7692307692307693,
+            "held90": 0.9230769230769231,
             "misses": {
               "80": {
                 "hi": 1,
@@ -351,10 +351,10 @@
                 "lo": 1
               }
             },
-            "n": 12
+            "n": 13
           },
           "medium": {
-            "held80": 0.8333333333333334,
+            "held80": 0.8461538461538461,
             "held90": 1,
             "misses": {
               "80": {
@@ -366,11 +366,11 @@
                 "lo": 0
               }
             },
-            "n": 12
+            "n": 13
           },
           "wild": {
-            "held80": 0.6363636363636364,
-            "held90": 0.8181818181818182,
+            "held80": 0.6666666666666666,
+            "held90": 0.8333333333333334,
             "misses": {
               "80": {
                 "hi": 1,
@@ -381,55 +381,55 @@
                 "lo": 1
               }
             },
-            "n": 11
+            "n": 12
           }
         },
         "touch_bins": [
           {
-            "checks": 232,
+            "checks": 246,
             "happened": 8,
             "p_hi": 0.1,
             "p_lo": 0
           },
           {
-            "checks": 51,
+            "checks": 55,
             "happened": 12,
             "p_hi": 0.2,
             "p_lo": 0.1
           },
           {
-            "checks": 34,
-            "happened": 7,
+            "checks": 36,
+            "happened": 8,
             "p_hi": 0.3,
             "p_lo": 0.2
           },
           {
-            "checks": 27,
-            "happened": 15,
+            "checks": 32,
+            "happened": 17,
             "p_hi": 0.4,
             "p_lo": 0.3
           },
           {
-            "checks": 29,
+            "checks": 31,
             "happened": 13,
             "p_hi": 0.5,
             "p_lo": 0.4
           },
           {
-            "checks": 23,
-            "happened": 12,
+            "checks": 26,
+            "happened": 13,
             "p_hi": 0.6,
             "p_lo": 0.5
           },
           {
-            "checks": 9,
-            "happened": 6,
+            "checks": 11,
+            "happened": 8,
             "p_hi": 0.7,
             "p_lo": 0.6
           },
           {
-            "checks": 15,
-            "happened": 11,
+            "checks": 19,
+            "happened": 14,
             "p_hi": 0.8,
             "p_lo": 0.7
           },
@@ -447,23 +447,23 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
-            "ewma": 0.11525011725003154,
-            "main": 0.09736643622103594,
-            "naive": 0.11564388059661194,
-            "ratio_ewma": 0.8448272205207609,
-            "ratio_naive": 0.8419506135449463
+            "ewma": 0.11148568722208467,
+            "main": 0.09594614245148851,
+            "naive": 0.11337950285619602,
+            "ratio_ewma": 0.8606139930801999,
+            "ratio_naive": 0.8462388706464962
           },
           "90": {
-            "ewma": 0.15889853748282387,
-            "main": 0.1261471903584238,
-            "naive": 0.1586854325929147,
-            "ratio_ewma": 0.7938851568854728,
-            "ratio_naive": 0.7949512963930142
+            "ewma": 0.15287524323551285,
+            "main": 0.12471398162245684,
+            "naive": 0.1554738770903036,
+            "ratio_ewma": 0.8157892604646783,
+            "ratio_naive": 0.8021539306569131
           }
         }
       }
@@ -473,86 +473,86 @@
         "N": 330,
         "T1": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T2": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T3": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T4": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T5": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T6": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "backtest": {
           "80": {
-            "dq_p": 0.05377553875269536,
+            "dq_p": 0.0490882881714009,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.37182411788912995
+                "e": 0.33564145349197333
               },
               "lo": {
                 "alarm": false,
-                "e": 0.7978465621991984
+                "e": 0.6974680974635384
               }
             },
-            "kupiec_p": 0.562166627035289
+            "kupiec_p": 0.6738184612126057
           },
           "90": {
-            "dq_p": 0.19825841585216875,
+            "dq_p": 0.19136576969270278,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.34581187703629734
+                "e": 0.32633684580845757
               },
               "lo": {
                 "alarm": false,
-                "e": 0.7782375370896168
+                "e": 0.7158374703652522
               }
             },
-            "kupiec_p": 0.9188253499661178
+            "kupiec_p": 0.8433735241873416
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 8,
+          "count": 9,
           "range": [
-            6,
-            11
+            7,
+            12
           ],
-          "share": 0.7272727272727273
+          "share": 0.75
         },
         "held90": {
-          "count": 10,
+          "count": 11,
           "range": [
             8,
-            11
+            12
           ],
-          "share": 0.9090909090909091
+          "share": 0.9166666666666666
         },
         "misses": {
           "80": {
@@ -564,7 +564,7 @@
             "lo": 1
           }
         },
-        "n": 11,
+        "n": 12,
         "now_bins": [
           {
             "checks": 2647,
@@ -631,7 +631,7 @@
         "now_chance_windows": 5,
         "now_chances_e": 0.9997305537017092,
         "now_chances_off": null,
-        "now_chances_skipped": 7,
+        "now_chances_skipped": 8,
         "now_history_bins": [
           {
             "checks": 217335,
@@ -696,7 +696,7 @@
         ],
         "now_stale_skill": -0.12080932945824974,
         "stale_hidden": 0,
-        "stale_share": 0.2727272727272727,
+        "stale_share": 0.25,
         "thirds": {
           "calm": {
             "held80": 1,
@@ -729,7 +729,7 @@
             "n": 4
           },
           "wild": {
-            "held80": 0.3333333333333333,
+            "held80": 0.5,
             "held90": 1,
             "misses": {
               "80": {
@@ -741,18 +741,18 @@
                 "lo": 0
               }
             },
-            "n": 3
+            "n": 4
           }
         },
         "touch_bins": [
           {
-            "checks": 40,
+            "checks": 42,
             "happened": 3,
             "p_hi": 0.1,
             "p_lo": 0
           },
           {
-            "checks": 19,
+            "checks": 21,
             "happened": 3,
             "p_hi": 0.2,
             "p_lo": 0.1
@@ -764,8 +764,8 @@
             "p_lo": 0.2
           },
           {
-            "checks": 11,
-            "happened": 4,
+            "checks": 13,
+            "happened": 5,
             "p_hi": 0.4,
             "p_lo": 0.3
           },
@@ -776,14 +776,14 @@
             "p_lo": 0.4
           },
           {
-            "checks": 11,
-            "happened": 8,
+            "checks": 13,
+            "happened": 9,
             "p_hi": 0.6,
             "p_lo": 0.5
           },
           {
-            "checks": 10,
-            "happened": 6,
+            "checks": 12,
+            "happened": 7,
             "p_hi": 0.7,
             "p_lo": 0.6
           },
@@ -794,8 +794,8 @@
             "p_lo": 0.7
           },
           {
-            "checks": 6,
-            "happened": 4,
+            "checks": 8,
+            "happened": 6,
             "p_hi": 0.9,
             "p_lo": 0.8
           },
@@ -807,23 +807,23 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
-            "ewma": 0.20037421816736034,
-            "main": 0.18507132116082825,
-            "naive": 0.2092213457922002,
-            "ratio_ewma": 0.9236284131436984,
-            "ratio_naive": 0.8845718894507165
+            "ewma": 0.19244896650432433,
+            "main": 0.1810779830757785,
+            "naive": 0.1991570107357946,
+            "ratio_ewma": 0.9409142920583554,
+            "ratio_naive": 0.9092222383072416
           },
           "90": {
-            "ewma": 0.27032733774601875,
-            "main": 0.21848924134642242,
-            "naive": 0.29052442594185396,
-            "ratio_ewma": 0.8082395334788526,
-            "ratio_naive": 0.7520511937614196
+            "ewma": 0.2606634760917535,
+            "main": 0.21706241754678623,
+            "naive": 0.2764199138699638,
+            "ratio_ewma": 0.8327304645871457,
+            "ratio_naive": 0.7852633137310755
           }
         }
       },
@@ -831,113 +831,113 @@
         "N": 990,
         "T1": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T2": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T3": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T4": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T5": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "T6": {
           "N": 990,
-          "n": 35,
+          "n": 38,
           "pass": null,
-          "text": "not enough checks yet (35 of 990)"
+          "text": "not enough checks yet (38 of 990)"
         },
         "backtest": {
           "80": {
-            "dq_p": 0.5210922724494143,
+            "dq_p": 0.534278759441495,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.1686939920837342
+                "e": 0.2332905181560874
               },
               "lo": {
                 "alarm": false,
-                "e": 0.5277867618647129
+                "e": 0.41078637197094714
               }
             },
-            "kupiec_p": 0.677767771233031
+            "kupiec_p": 0.5783800915368815
           },
           "90": {
-            "dq_p": 0.30980875516551065,
+            "dq_p": 0.25456306041424703,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.3835497741041386
+                "e": 0.6419573555085344
               },
               "lo": {
                 "alarm": false,
-                "e": 0.7577572296860156
+                "e": 0.6419573555085345
               }
             },
-            "kupiec_p": 0.4239500426725934
+            "kupiec_p": 0.2682337143563639
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 27,
+          "count": 29,
           "range": [
-            23,
-            32
-          ],
-          "share": 0.7714285714285715
-        },
-        "held90": {
-          "count": 30,
-          "range": [
-            28,
+            25,
             35
           ],
-          "share": 0.8571428571428571
+          "share": 0.7631578947368421
+        },
+        "held90": {
+          "count": 32,
+          "range": [
+            30,
+            37
+          ],
+          "share": 0.8421052631578947
         },
         "misses": {
           "80": {
-            "hi": 3,
+            "hi": 4,
             "lo": 5
           },
           "90": {
-            "hi": 2,
+            "hi": 3,
             "lo": 3
           }
         },
-        "n": 35,
-        "now_e": 0.9973180286095852,
-        "now_held80": 0.7494949494949495,
-        "now_held90": 0.8505050505050505,
+        "n": 38,
+        "now_e": 0.9873567884966356,
+        "now_held80": 0.7592592592592593,
+        "now_held90": 0.8555555555555555,
         "now_history_held80": 0.7944204178595359,
         "now_history_held90": 0.8878601449716756,
         "now_history_windows": 1095,
         "now_off": null,
         "now_skipped": 3,
-        "now_windows": 33,
+        "now_windows": 36,
         "stale_hidden": 0,
-        "stale_share": 0.11428571428571428,
+        "stale_share": 0.10526315789473684,
         "thirds": {
           "calm": {
-            "held80": 0.8333333333333334,
-            "held90": 0.9166666666666666,
+            "held80": 0.8461538461538461,
+            "held90": 0.9230769230769231,
             "misses": {
               "80": {
                 "hi": 1,
@@ -948,26 +948,26 @@
                 "lo": 1
               }
             },
-            "n": 12
+            "n": 13
           },
           "medium": {
-            "held80": 0.75,
-            "held90": 0.9166666666666666,
+            "held80": 0.6923076923076923,
+            "held90": 0.8461538461538461,
             "misses": {
               "80": {
-                "hi": 0,
+                "hi": 1,
                 "lo": 3
               },
               "90": {
-                "hi": 0,
+                "hi": 1,
                 "lo": 1
               }
             },
-            "n": 12
+            "n": 13
           },
           "wild": {
-            "held80": 0.7272727272727273,
-            "held90": 0.7272727272727273,
+            "held80": 0.75,
+            "held90": 0.75,
             "misses": {
               "80": {
                 "hi": 2,
@@ -978,55 +978,55 @@
                 "lo": 1
               }
             },
-            "n": 11
+            "n": 12
           }
         },
         "touch_bins": [
           {
-            "checks": 216,
+            "checks": 230,
             "happened": 8,
             "p_hi": 0.1,
             "p_lo": 0
           },
           {
-            "checks": 50,
+            "checks": 54,
             "happened": 7,
             "p_hi": 0.2,
             "p_lo": 0.1
           },
           {
-            "checks": 40,
-            "happened": 12,
+            "checks": 43,
+            "happened": 13,
             "p_hi": 0.3,
             "p_lo": 0.2
           },
           {
-            "checks": 29,
-            "happened": 11,
+            "checks": 34,
+            "happened": 13,
             "p_hi": 0.4,
             "p_lo": 0.3
           },
           {
-            "checks": 30,
-            "happened": 17,
+            "checks": 32,
+            "happened": 18,
             "p_hi": 0.5,
             "p_lo": 0.4
           },
           {
-            "checks": 19,
-            "happened": 12,
+            "checks": 21,
+            "happened": 13,
             "p_hi": 0.6,
             "p_lo": 0.5
           },
           {
-            "checks": 30,
-            "happened": 22,
+            "checks": 32,
+            "happened": 24,
             "p_hi": 0.7,
             "p_lo": 0.6
           },
           {
-            "checks": 6,
-            "happened": 5,
+            "checks": 10,
+            "happened": 8,
             "p_hi": 0.8,
             "p_lo": 0.7
           },
@@ -1044,23 +1044,23 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
-            "ewma": 0.1141372223559707,
-            "main": 0.10688176098274342,
-            "naive": 0.11424688209927421,
-            "ratio_ewma": 0.9364321189576615,
-            "ratio_naive": 0.9355332856249774
+            "ewma": 0.11283727353612372,
+            "main": 0.10718749219398001,
+            "naive": 0.11433412968910965,
+            "ratio_ewma": 0.9499298311179507,
+            "ratio_naive": 0.9374934018865378
           },
           "90": {
-            "ewma": 0.15409251472073837,
-            "main": 0.13822317660259056,
-            "naive": 0.14739772758831635,
-            "ratio_ewma": 0.8970142180695293,
-            "ratio_naive": 0.9377564964139039
+            "ewma": 0.14887893821329543,
+            "main": 0.13541315889030062,
+            "naive": 0.14755636674620587,
+            "ratio_ewma": 0.9095521536854145,
+            "ratio_naive": 0.9177046160482432
           }
         }
       }
@@ -1070,39 +1070,39 @@
         "N": 330,
         "T1": {
           "N": 330,
-          "n": 4,
+          "n": 5,
           "pass": null,
-          "text": "not enough checks yet (4 of 330)"
+          "text": "not enough checks yet (5 of 330)"
         },
         "T2": {
           "N": 330,
-          "n": 4,
+          "n": 5,
           "pass": null,
-          "text": "not enough checks yet (4 of 330)"
+          "text": "not enough checks yet (5 of 330)"
         },
         "T3": {
           "N": 330,
-          "n": 4,
+          "n": 5,
           "pass": null,
-          "text": "not enough checks yet (4 of 330)"
+          "text": "not enough checks yet (5 of 330)"
         },
         "T4": {
           "N": 330,
-          "n": 4,
+          "n": 5,
           "pass": null,
-          "text": "not enough checks yet (4 of 330)"
+          "text": "not enough checks yet (5 of 330)"
         },
         "T5": {
           "N": 330,
-          "n": 4,
+          "n": 5,
           "pass": null,
-          "text": "not enough checks yet (4 of 330)"
+          "text": "not enough checks yet (5 of 330)"
         },
         "T6": {
           "N": 330,
-          "n": 1,
+          "n": 2,
           "pass": null,
-          "text": "not enough checks yet (1 of 330)"
+          "text": "not enough checks yet (2 of 330)"
         },
         "backtest": {
           "80": {
@@ -1110,46 +1110,46 @@
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 1.02421875
+                "e": 0.8367568124999999
               },
               "lo": {
                 "alarm": false,
-                "e": 1.02421875
+                "e": 0.8367568124999999
               }
             },
-            "kupiec_p": 0.1815184000047853
+            "kupiec_p": 0.30631540550273384
           },
           "90": {
             "dq_p": null,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 1.8936597656249998
+                "e": 1.580911365234375
               },
               "lo": {
                 "alarm": false,
-                "e": 1.8936597656249998
+                "e": 1.580911365234375
               }
             },
-            "kupiec_p": 0.04322438145248494
+            "kupiec_p": 0.07769902081086572
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 2,
-          "range": [
-            1,
-            4
-          ],
-          "share": 0.5
-        },
-        "held90": {
-          "count": 2,
+          "count": 3,
           "range": [
             2,
-            4
+            5
           ],
-          "share": 0.5
+          "share": 0.6
+        },
+        "held90": {
+          "count": 3,
+          "range": [
+            3,
+            5
+          ],
+          "share": 0.6
         },
         "misses": {
           "80": {
@@ -1161,7 +1161,7 @@
             "lo": 1
           }
         },
-        "n": 4,
+        "n": 5,
         "stale_hidden": 0,
         "stale_share": 0,
         "thirds": {
@@ -1193,7 +1193,7 @@
                 "lo": 0
               }
             },
-            "n": 1
+            "n": 2
           },
           "wild": {
             "held80": 1,
@@ -1213,13 +1213,13 @@
         },
         "touch_bins": [
           {
-            "checks": 2,
+            "checks": 4,
             "happened": 0,
             "p_hi": 0.1,
             "p_lo": 0
           },
           {
-            "checks": 2,
+            "checks": 4,
             "happened": 0,
             "p_hi": 0.2,
             "p_lo": 0.1
@@ -1231,8 +1231,8 @@
             "p_lo": 0.2
           },
           {
-            "checks": 2,
-            "happened": 1,
+            "checks": 4,
+            "happened": 2,
             "p_hi": 0.4,
             "p_lo": 0.3
           },
@@ -1243,20 +1243,20 @@
             "p_lo": 0.4
           },
           {
-            "checks": 2,
-            "happened": 1,
+            "checks": 4,
+            "happened": 2,
             "p_hi": 0.6,
             "p_lo": 0.5
           },
           {
-            "checks": 2,
-            "happened": 1,
+            "checks": 4,
+            "happened": 3,
             "p_hi": 0.7,
             "p_lo": 0.6
           },
           {
-            "checks": 2,
-            "happened": 2,
+            "checks": 4,
+            "happened": 4,
             "p_hi": 0.8,
             "p_lo": 0.7
           },
@@ -1274,23 +1274,1078 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
-            "ewma": 0.5339194825460396,
-            "main": 0.4536232382985962,
-            "naive": 0.5319908288773834,
-            "ratio_ewma": 0.8496098253157123,
-            "ratio_naive": 0.8526899594412937
+            "ewma": 0.45565860158426863,
+            "main": 0.39142160618631394,
+            "naive": 0.4485951203108442,
+            "ratio_ewma": 0.8590238499292878,
+            "ratio_naive": 0.8725498527828097
           },
           "90": {
-            "ewma": 0.748224620970478,
-            "main": 0.5090432307166131,
-            "naive": 0.7271134802055732,
-            "ratio_ewma": 0.6803347770838697,
-            "ratio_naive": 0.7000877367487311
+            "ewma": 0.6403916353899284,
+            "main": 0.4490465231868364,
+            "naive": 0.6192132710278749,
+            "ratio_ewma": 0.7012061032205961,
+            "ratio_naive": 0.7251887906753566
+          }
+        }
+      },
+      "8h": {
+        "N": 990,
+        "T1": {
+          "N": 990,
+          "n": 6,
+          "pass": null,
+          "text": "not enough checks yet (6 of 990)"
+        },
+        "T2": {
+          "N": 990,
+          "n": 6,
+          "pass": null,
+          "text": "not enough checks yet (6 of 990)"
+        },
+        "T3": {
+          "N": 990,
+          "n": 6,
+          "pass": null,
+          "text": "not enough checks yet (6 of 990)"
+        },
+        "T4": {
+          "N": 990,
+          "n": 6,
+          "pass": null,
+          "text": "not enough checks yet (6 of 990)"
+        },
+        "T5": {
+          "N": 990,
+          "n": 6,
+          "pass": null,
+          "text": "not enough checks yet (6 of 990)"
+        },
+        "T6": {
+          "N": 990,
+          "n": 6,
+          "pass": null,
+          "text": "not enough checks yet (6 of 990)"
+        },
+        "backtest": {
+          "80": {
+            "dq_p": null,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.3150793781249999
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.3150793781249999
+              }
+            },
+            "kupiec_p": 0.10176116164752942
+          },
+          "90": {
+            "dq_p": null,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.48688023833007815
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.48688023833007815
+              }
+            },
+            "kupiec_p": 0.26083378804610663
+          }
+        },
+        "drift_at": null,
+        "held80": {
+          "count": 6,
+          "range": [
+            3,
+            6
+          ],
+          "share": 1
+        },
+        "held90": {
+          "count": 6,
+          "range": [
+            4,
+            6
+          ],
+          "share": 1
+        },
+        "misses": {
+          "80": {
+            "hi": 0,
+            "lo": 0
+          },
+          "90": {
+            "hi": 0,
+            "lo": 0
+          }
+        },
+        "n": 6,
+        "stale_hidden": 0,
+        "stale_share": 0,
+        "thirds": {
+          "calm": {
+            "held80": 1,
+            "held90": 1,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 2
+          },
+          "medium": {
+            "held80": 1,
+            "held90": 1,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 2
+          },
+          "wild": {
+            "held80": 1,
+            "held90": 1,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 2
+          }
+        },
+        "touch_bins": [
+          {
+            "checks": 24,
+            "happened": 0,
+            "p_hi": 0.1,
+            "p_lo": 0
+          },
+          {
+            "checks": 12,
+            "happened": 2,
+            "p_hi": 0.2,
+            "p_lo": 0.1
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.3,
+            "p_lo": 0.2
+          },
+          {
+            "checks": 12,
+            "happened": 5,
+            "p_hi": 0.4,
+            "p_lo": 0.3
+          },
+          {
+            "checks": 8,
+            "happened": 4,
+            "p_hi": 0.5,
+            "p_lo": 0.4
+          },
+          {
+            "checks": 4,
+            "happened": 2,
+            "p_hi": 0.6,
+            "p_lo": 0.5
+          },
+          {
+            "checks": 12,
+            "happened": 10,
+            "p_hi": 0.7,
+            "p_lo": 0.6
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.8,
+            "p_lo": 0.7
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.9,
+            "p_lo": 0.8
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 1,
+            "p_lo": 0.9
+          }
+        ],
+        "window": {
+          "end": 1796688000,
+          "start": 1765152000
+        },
+        "winkler": {
+          "80": {
+            "ewma": 0.09674831598401772,
+            "main": 0.09674831598401772,
+            "naive": 0.09958226827802912,
+            "ratio_ewma": 1,
+            "ratio_naive": 0.9715415972841758
+          },
+          "90": {
+            "ewma": 0.13937598200067883,
+            "main": 0.13937598200067883,
+            "naive": 0.12339491035210494,
+            "ratio_ewma": 1,
+            "ratio_naive": 1.1295115949513008
+          }
+        }
+      }
+    },
+    "SOL": {
+      "24h": {
+        "N": 330,
+        "T1": {
+          "N": 330,
+          "n": 12,
+          "pass": null,
+          "text": "not enough checks yet (12 of 330)"
+        },
+        "T2": {
+          "N": 330,
+          "n": 12,
+          "pass": null,
+          "text": "not enough checks yet (12 of 330)"
+        },
+        "T3": {
+          "N": 330,
+          "n": 12,
+          "pass": null,
+          "text": "not enough checks yet (12 of 330)"
+        },
+        "T4": {
+          "N": 330,
+          "n": 12,
+          "pass": null,
+          "text": "not enough checks yet (12 of 330)"
+        },
+        "T5": {
+          "N": 330,
+          "n": 12,
+          "pass": null,
+          "text": "not enough checks yet (12 of 330)"
+        },
+        "T6": {
+          "N": 330,
+          "n": 12,
+          "pass": null,
+          "text": "not enough checks yet (12 of 330)"
+        },
+        "backtest": {
+          "80": {
+            "dq_p": 0.18810391725407907,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.33564145349197333
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.33564145349197333
+              }
+            },
+            "kupiec_p": 0.767827357998647
+          },
+          "90": {
+            "dq_p": 0.20725843212918488,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.32633684580845757
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.7158374703652522
+              }
+            },
+            "kupiec_p": 0.8433735241873416
+          }
+        },
+        "drift_at": null,
+        "held80": {
+          "count": 10,
+          "range": [
+            7,
+            12
+          ],
+          "share": 0.8333333333333334
+        },
+        "held90": {
+          "count": 11,
+          "range": [
+            8,
+            12
+          ],
+          "share": 0.9166666666666666
+        },
+        "misses": {
+          "80": {
+            "hi": 1,
+            "lo": 1
+          },
+          "90": {
+            "hi": 0,
+            "lo": 1
+          }
+        },
+        "n": 12,
+        "now_bins": [
+          {
+            "checks": 2781,
+            "happened": 139,
+            "p_hi": 0.1,
+            "p_lo": 0
+          },
+          {
+            "checks": 608,
+            "happened": 138,
+            "p_hi": 0.2,
+            "p_lo": 0.1
+          },
+          {
+            "checks": 350,
+            "happened": 134,
+            "p_hi": 0.3,
+            "p_lo": 0.2
+          },
+          {
+            "checks": 329,
+            "happened": 131,
+            "p_hi": 0.4,
+            "p_lo": 0.3
+          },
+          {
+            "checks": 291,
+            "happened": 125,
+            "p_hi": 0.5,
+            "p_lo": 0.4
+          },
+          {
+            "checks": 227,
+            "happened": 159,
+            "p_hi": 0.6,
+            "p_lo": 0.5
+          },
+          {
+            "checks": 198,
+            "happened": 136,
+            "p_hi": 0.7,
+            "p_lo": 0.6
+          },
+          {
+            "checks": 180,
+            "happened": 169,
+            "p_hi": 0.8,
+            "p_lo": 0.7
+          },
+          {
+            "checks": 19,
+            "happened": 18,
+            "p_hi": 0.9,
+            "p_lo": 0.8
+          },
+          {
+            "checks": 5,
+            "happened": 5,
+            "p_hi": 1,
+            "p_lo": 0.9
+          }
+        ],
+        "now_brier": 0.11847030110965867,
+        "now_chance_windows": 5,
+        "now_chances_e": 0.9999277629601744,
+        "now_chances_off": null,
+        "now_chances_skipped": 8,
+        "now_history_bins": [
+          {
+            "checks": 207779,
+            "happened": 4547,
+            "p_hi": 0.1,
+            "p_lo": 0
+          },
+          {
+            "checks": 41377,
+            "happened": 6504,
+            "p_hi": 0.2,
+            "p_lo": 0.1
+          },
+          {
+            "checks": 27462,
+            "happened": 6901,
+            "p_hi": 0.3,
+            "p_lo": 0.2
+          },
+          {
+            "checks": 23391,
+            "happened": 8278,
+            "p_hi": 0.4,
+            "p_lo": 0.3
+          },
+          {
+            "checks": 20937,
+            "happened": 9402,
+            "p_hi": 0.5,
+            "p_lo": 0.4
+          },
+          {
+            "checks": 18310,
+            "happened": 10229,
+            "p_hi": 0.6,
+            "p_lo": 0.5
+          },
+          {
+            "checks": 15664,
+            "happened": 10374,
+            "p_hi": 0.7,
+            "p_lo": 0.6
+          },
+          {
+            "checks": 13188,
+            "happened": 9901,
+            "p_hi": 0.8,
+            "p_lo": 0.7
+          },
+          {
+            "checks": 2891,
+            "happened": 2432,
+            "p_hi": 0.9,
+            "p_lo": 0.8
+          },
+          {
+            "checks": 358,
+            "happened": 332,
+            "p_hi": 1,
+            "p_lo": 0.9
+          }
+        ],
+        "now_stale_skill": -0.001084297194457351,
+        "stale_hidden": 0,
+        "stale_share": 0.25,
+        "thirds": {
+          "calm": {
+            "held80": 1,
+            "held90": 1,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 4
+          },
+          "medium": {
+            "held80": 0.75,
+            "held90": 0.75,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 1
+              },
+              "90": {
+                "hi": 0,
+                "lo": 1
+              }
+            },
+            "n": 4
+          },
+          "wild": {
+            "held80": 0.75,
+            "held90": 1,
+            "misses": {
+              "80": {
+                "hi": 1,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 4
+          }
+        },
+        "touch_bins": [
+          {
+            "checks": 43,
+            "happened": 2,
+            "p_hi": 0.1,
+            "p_lo": 0
+          },
+          {
+            "checks": 19,
+            "happened": 4,
+            "p_hi": 0.2,
+            "p_lo": 0.1
+          },
+          {
+            "checks": 12,
+            "happened": 3,
+            "p_hi": 0.3,
+            "p_lo": 0.2
+          },
+          {
+            "checks": 12,
+            "happened": 3,
+            "p_hi": 0.4,
+            "p_lo": 0.3
+          },
+          {
+            "checks": 10,
+            "happened": 2,
+            "p_hi": 0.5,
+            "p_lo": 0.4
+          },
+          {
+            "checks": 14,
+            "happened": 8,
+            "p_hi": 0.6,
+            "p_lo": 0.5
+          },
+          {
+            "checks": 12,
+            "happened": 6,
+            "p_hi": 0.7,
+            "p_lo": 0.6
+          },
+          {
+            "checks": 12,
+            "happened": 11,
+            "p_hi": 0.8,
+            "p_lo": 0.7
+          },
+          {
+            "checks": 10,
+            "happened": 7,
+            "p_hi": 0.9,
+            "p_lo": 0.8
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 1,
+            "p_lo": 0.9
+          }
+        ],
+        "window": {
+          "end": 1796688000,
+          "start": 1765152000
+        },
+        "winkler": {
+          "80": {
+            "ewma": 0.2193273659646967,
+            "main": 0.2112326302156505,
+            "naive": 0.23008792896406935,
+            "ratio_ewma": 0.963092905833059,
+            "ratio_naive": 0.9180517690201675
+          },
+          "90": {
+            "ewma": 0.3323027438684012,
+            "main": 0.29180806852342056,
+            "naive": 0.37230361186249206,
+            "ratio_ewma": 0.8781392086217098,
+            "ratio_naive": 0.7837905924780498
+          }
+        }
+      },
+      "8h": {
+        "N": 990,
+        "T1": {
+          "N": 990,
+          "n": 38,
+          "pass": null,
+          "text": "not enough checks yet (38 of 990)"
+        },
+        "T2": {
+          "N": 990,
+          "n": 38,
+          "pass": null,
+          "text": "not enough checks yet (38 of 990)"
+        },
+        "T3": {
+          "N": 990,
+          "n": 38,
+          "pass": null,
+          "text": "not enough checks yet (38 of 990)"
+        },
+        "T4": {
+          "N": 990,
+          "n": 38,
+          "pass": null,
+          "text": "not enough checks yet (38 of 990)"
+        },
+        "T5": {
+          "N": 990,
+          "n": 38,
+          "pass": null,
+          "text": "not enough checks yet (38 of 990)"
+        },
+        "T6": {
+          "N": 990,
+          "n": 38,
+          "pass": null,
+          "text": "not enough checks yet (38 of 990)"
+        },
+        "backtest": {
+          "80": {
+            "dq_p": 0.24188892312796473,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 1.500060484249223
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.41078637197094714
+              }
+            },
+            "kupiec_p": 0.09239136891339533
+          },
+          "90": {
+            "dq_p": 0.9444103372768078,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.18607557125113816
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.33427552562010504
+              }
+            },
+            "kupiec_p": 0.6545299765320384
+          }
+        },
+        "drift_at": null,
+        "held80": {
+          "count": 26,
+          "range": [
+            25,
+            35
+          ],
+          "share": 0.6842105263157895
+        },
+        "held90": {
+          "count": 35,
+          "range": [
+            30,
+            37
+          ],
+          "share": 0.9210526315789473
+        },
+        "misses": {
+          "80": {
+            "hi": 7,
+            "lo": 5
+          },
+          "90": {
+            "hi": 1,
+            "lo": 2
+          }
+        },
+        "n": 38,
+        "now_e": 0.968752309153499,
+        "now_held80": 0.762962962962963,
+        "now_held90": 0.8574074074074074,
+        "now_history_held80": 0.794300328827183,
+        "now_history_held90": 0.8841188649372793,
+        "now_history_windows": 1095,
+        "now_off": null,
+        "now_skipped": 3,
+        "now_windows": 36,
+        "stale_hidden": 0,
+        "stale_share": 0.10526315789473684,
+        "thirds": {
+          "calm": {
+            "held80": 0.6923076923076923,
+            "held90": 0.9230769230769231,
+            "misses": {
+              "80": {
+                "hi": 2,
+                "lo": 2
+              },
+              "90": {
+                "hi": 0,
+                "lo": 1
+              }
+            },
+            "n": 13
+          },
+          "medium": {
+            "held80": 0.7692307692307693,
+            "held90": 0.8461538461538461,
+            "misses": {
+              "80": {
+                "hi": 1,
+                "lo": 2
+              },
+              "90": {
+                "hi": 1,
+                "lo": 1
+              }
+            },
+            "n": 13
+          },
+          "wild": {
+            "held80": 0.5833333333333334,
+            "held90": 1,
+            "misses": {
+              "80": {
+                "hi": 4,
+                "lo": 1
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 12
+          }
+        },
+        "touch_bins": [
+          {
+            "checks": 229,
+            "happened": 8,
+            "p_hi": 0.1,
+            "p_lo": 0
+          },
+          {
+            "checks": 54,
+            "happened": 10,
+            "p_hi": 0.2,
+            "p_lo": 0.1
+          },
+          {
+            "checks": 36,
+            "happened": 11,
+            "p_hi": 0.3,
+            "p_lo": 0.2
+          },
+          {
+            "checks": 29,
+            "happened": 5,
+            "p_hi": 0.4,
+            "p_lo": 0.3
+          },
+          {
+            "checks": 34,
+            "happened": 21,
+            "p_hi": 0.5,
+            "p_lo": 0.4
+          },
+          {
+            "checks": 30,
+            "happened": 19,
+            "p_hi": 0.6,
+            "p_lo": 0.5
+          },
+          {
+            "checks": 25,
+            "happened": 15,
+            "p_hi": 0.7,
+            "p_lo": 0.6
+          },
+          {
+            "checks": 19,
+            "happened": 13,
+            "p_hi": 0.8,
+            "p_lo": 0.7
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.9,
+            "p_lo": 0.8
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 1,
+            "p_lo": 0.9
+          }
+        ],
+        "window": {
+          "end": 1796688000,
+          "start": 1765152000
+        },
+        "winkler": {
+          "80": {
+            "ewma": 0.11166938959017436,
+            "main": 0.10209560191928407,
+            "naive": 0.11564999153929316,
+            "ratio_ewma": 0.9142666785765912,
+            "ratio_naive": 0.882798178887857
+          },
+          "90": {
+            "ewma": 0.139309267852905,
+            "main": 0.12749478034061,
+            "naive": 0.1472135776539873,
+            "ratio_ewma": 0.9151923795567586,
+            "ratio_naive": 0.8660531343126201
+          }
+        }
+      }
+    },
+    "XAG": {
+      "24h": {
+        "N": 330,
+        "T1": {
+          "N": 330,
+          "n": 1,
+          "pass": null,
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T2": {
+          "N": 330,
+          "n": 1,
+          "pass": null,
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T3": {
+          "N": 330,
+          "n": 1,
+          "pass": null,
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T4": {
+          "N": 330,
+          "n": 1,
+          "pass": null,
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T5": {
+          "N": 330,
+          "n": 1,
+          "pass": null,
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T6": {
+          "N": 330,
+          "n": 0,
+          "pass": null,
+          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "backtest": {
+          "80": {
+            "dq_p": null,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.6899999999999998
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.6899999999999998
+              }
+            },
+            "kupiec_p": 0.5041034442110592
+          },
+          "90": {
+            "dq_p": null,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.8450000000000002
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.8450000000000002
+              }
+            },
+            "kupiec_p": 0.6462028531649444
+          }
+        },
+        "drift_at": null,
+        "held80": {
+          "count": 1,
+          "range": [
+            0,
+            1
+          ],
+          "share": 1
+        },
+        "held90": {
+          "count": 1,
+          "range": [
+            0,
+            1
+          ],
+          "share": 1
+        },
+        "misses": {
+          "80": {
+            "hi": 0,
+            "lo": 0
+          },
+          "90": {
+            "hi": 0,
+            "lo": 0
+          }
+        },
+        "n": 1,
+        "stale_hidden": 0,
+        "stale_share": 0,
+        "thirds": {
+          "calm": {
+            "held80": 1,
+            "held90": 1,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 1
+          },
+          "medium": {
+            "held80": null,
+            "held90": null,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 0
+          },
+          "wild": {
+            "held80": null,
+            "held90": null,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 0
+          }
+        },
+        "touch_bins": [
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.1,
+            "p_lo": 0
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.2,
+            "p_lo": 0.1
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.3,
+            "p_lo": 0.2
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.4,
+            "p_lo": 0.3
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.5,
+            "p_lo": 0.4
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.6,
+            "p_lo": 0.5
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.7,
+            "p_lo": 0.6
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.8,
+            "p_lo": 0.7
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.9,
+            "p_lo": 0.8
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 1,
+            "p_lo": 0.9
+          }
+        ],
+        "window": {
+          "end": 1796688000,
+          "start": 1765152000
+        },
+        "winkler": {
+          "80": {
+            "ewma": null,
+            "main": 0.07267015282664262,
+            "naive": null,
+            "ratio_ewma": null,
+            "ratio_naive": null
+          },
+          "90": {
+            "ewma": null,
+            "main": 0.10416636071737807,
+            "naive": null,
+            "ratio_ewma": null,
+            "ratio_naive": null
           }
         }
       },
@@ -1300,37 +2355,37 @@
           "N": 990,
           "n": 3,
           "pass": null,
-          "text": "not enough checks yet (3 of 990)"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T2": {
           "N": 990,
           "n": 3,
           "pass": null,
-          "text": "not enough checks yet (3 of 990)"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T3": {
           "N": 990,
           "n": 3,
           "pass": null,
-          "text": "not enough checks yet (3 of 990)"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T4": {
           "N": 990,
           "n": 3,
           "pass": null,
-          "text": "not enough checks yet (3 of 990)"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T5": {
           "N": 990,
           "n": 3,
           "pass": null,
-          "text": "not enough checks yet (3 of 990)"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T6": {
           "N": 990,
-          "n": 3,
+          "n": 0,
           "pass": null,
-          "text": "not enough checks yet (3 of 990)"
+          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "backtest": {
           "80": {
@@ -1441,14 +2496,14 @@
         },
         "touch_bins": [
           {
-            "checks": 12,
+            "checks": 0,
             "happened": 0,
             "p_hi": 0.1,
             "p_lo": 0
           },
           {
-            "checks": 6,
-            "happened": 1,
+            "checks": 0,
+            "happened": 0,
             "p_hi": 0.2,
             "p_lo": 0.1
           },
@@ -1459,26 +2514,26 @@
             "p_lo": 0.2
           },
           {
-            "checks": 6,
-            "happened": 2,
+            "checks": 0,
+            "happened": 0,
             "p_hi": 0.4,
             "p_lo": 0.3
           },
           {
-            "checks": 3,
-            "happened": 1,
+            "checks": 0,
+            "happened": 0,
             "p_hi": 0.5,
             "p_lo": 0.4
           },
           {
-            "checks": 3,
-            "happened": 1,
+            "checks": 0,
+            "happened": 0,
             "p_hi": 0.6,
             "p_lo": 0.5
           },
           {
-            "checks": 6,
-            "happened": 5,
+            "checks": 0,
+            "happened": 0,
             "p_hi": 0.7,
             "p_lo": 0.6
           },
@@ -1502,256 +2557,126 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
-            "ewma": 0.09757870398275074,
-            "main": 0.09757870398275074,
-            "naive": 0.10230241575798493,
-            "ratio_ewma": 1,
-            "ratio_naive": 0.9538259997065075
+            "ewma": null,
+            "main": 0.05444120119779041,
+            "naive": null,
+            "ratio_ewma": null,
+            "ratio_naive": null
           },
           "90": {
-            "ewma": 0.14053385512757435,
-            "main": 0.14053385512757435,
-            "naive": 0.12339491035210497,
-            "ratio_ewma": 1,
-            "ratio_naive": 1.1388950705224692
+            "ewma": null,
+            "main": 0.07500532280480417,
+            "naive": null,
+            "ratio_ewma": null,
+            "ratio_naive": null
           }
         }
       }
     },
-    "SOL": {
+    "XAU": {
       "24h": {
         "N": 330,
         "T1": {
           "N": 330,
-          "n": 11,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T2": {
           "N": 330,
-          "n": 11,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T3": {
           "N": 330,
-          "n": 11,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T4": {
           "N": 330,
-          "n": 11,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T5": {
           "N": 330,
-          "n": 11,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T6": {
           "N": 330,
-          "n": 11,
+          "n": 0,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "backtest": {
           "80": {
-            "dq_p": 0.2036792221436576,
+            "dq_p": null,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.37182411788912995
+                "e": 0.6899999999999998
               },
               "lo": {
                 "alarm": false,
-                "e": 0.37182411788912995
+                "e": 0.6899999999999998
               }
             },
-            "kupiec_p": 0.8787552678517773
+            "kupiec_p": 0.5041034442110592
           },
           "90": {
-            "dq_p": 0.21462612172641865,
+            "dq_p": null,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.34581187703629734
+                "e": 0.8450000000000002
               },
               "lo": {
                 "alarm": false,
-                "e": 0.7782375370896168
+                "e": 0.8450000000000002
               }
             },
-            "kupiec_p": 0.9188253499661178
+            "kupiec_p": 0.6462028531649444
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 9,
+          "count": 1,
           "range": [
-            6,
-            11
+            0,
+            1
           ],
-          "share": 0.8181818181818182
+          "share": 1
         },
         "held90": {
-          "count": 10,
+          "count": 1,
           "range": [
-            8,
-            11
+            0,
+            1
           ],
-          "share": 0.9090909090909091
+          "share": 1
         },
         "misses": {
           "80": {
-            "hi": 1,
-            "lo": 1
+            "hi": 0,
+            "lo": 0
           },
           "90": {
             "hi": 0,
-            "lo": 1
+            "lo": 0
           }
         },
-        "n": 11,
-        "now_bins": [
-          {
-            "checks": 2781,
-            "happened": 139,
-            "p_hi": 0.1,
-            "p_lo": 0
-          },
-          {
-            "checks": 608,
-            "happened": 138,
-            "p_hi": 0.2,
-            "p_lo": 0.1
-          },
-          {
-            "checks": 350,
-            "happened": 134,
-            "p_hi": 0.3,
-            "p_lo": 0.2
-          },
-          {
-            "checks": 329,
-            "happened": 131,
-            "p_hi": 0.4,
-            "p_lo": 0.3
-          },
-          {
-            "checks": 291,
-            "happened": 125,
-            "p_hi": 0.5,
-            "p_lo": 0.4
-          },
-          {
-            "checks": 227,
-            "happened": 159,
-            "p_hi": 0.6,
-            "p_lo": 0.5
-          },
-          {
-            "checks": 198,
-            "happened": 136,
-            "p_hi": 0.7,
-            "p_lo": 0.6
-          },
-          {
-            "checks": 180,
-            "happened": 169,
-            "p_hi": 0.8,
-            "p_lo": 0.7
-          },
-          {
-            "checks": 19,
-            "happened": 18,
-            "p_hi": 0.9,
-            "p_lo": 0.8
-          },
-          {
-            "checks": 5,
-            "happened": 5,
-            "p_hi": 1,
-            "p_lo": 0.9
-          }
-        ],
-        "now_brier": 0.11847030110965867,
-        "now_chance_windows": 5,
-        "now_chances_e": 0.9999277629601744,
-        "now_chances_off": null,
-        "now_chances_skipped": 7,
-        "now_history_bins": [
-          {
-            "checks": 207779,
-            "happened": 4547,
-            "p_hi": 0.1,
-            "p_lo": 0
-          },
-          {
-            "checks": 41377,
-            "happened": 6504,
-            "p_hi": 0.2,
-            "p_lo": 0.1
-          },
-          {
-            "checks": 27462,
-            "happened": 6901,
-            "p_hi": 0.3,
-            "p_lo": 0.2
-          },
-          {
-            "checks": 23391,
-            "happened": 8278,
-            "p_hi": 0.4,
-            "p_lo": 0.3
-          },
-          {
-            "checks": 20937,
-            "happened": 9402,
-            "p_hi": 0.5,
-            "p_lo": 0.4
-          },
-          {
-            "checks": 18310,
-            "happened": 10229,
-            "p_hi": 0.6,
-            "p_lo": 0.5
-          },
-          {
-            "checks": 15664,
-            "happened": 10374,
-            "p_hi": 0.7,
-            "p_lo": 0.6
-          },
-          {
-            "checks": 13188,
-            "happened": 9901,
-            "p_hi": 0.8,
-            "p_lo": 0.7
-          },
-          {
-            "checks": 2891,
-            "happened": 2432,
-            "p_hi": 0.9,
-            "p_lo": 0.8
-          },
-          {
-            "checks": 358,
-            "happened": 332,
-            "p_hi": 1,
-            "p_lo": 0.9
-          }
-        ],
-        "now_stale_skill": -0.001084297194457351,
+        "n": 1,
         "stale_hidden": 0,
-        "stale_share": 0.2727272727272727,
+        "stale_share": 0,
         "thirds": {
           "calm": {
             "held80": 1,
@@ -1766,29 +2691,227 @@
                 "lo": 0
               }
             },
-            "n": 4
+            "n": 1
           },
           "medium": {
-            "held80": 0.75,
-            "held90": 0.75,
+            "held80": null,
+            "held90": null,
             "misses": {
               "80": {
                 "hi": 0,
-                "lo": 1
+                "lo": 0
               },
               "90": {
                 "hi": 0,
-                "lo": 1
+                "lo": 0
               }
             },
-            "n": 4
+            "n": 0
           },
           "wild": {
-            "held80": 0.6666666666666666,
+            "held80": null,
+            "held90": null,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 0
+              },
+              "90": {
+                "hi": 0,
+                "lo": 0
+              }
+            },
+            "n": 0
+          }
+        },
+        "touch_bins": [
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.1,
+            "p_lo": 0
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.2,
+            "p_lo": 0.1
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.3,
+            "p_lo": 0.2
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.4,
+            "p_lo": 0.3
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.5,
+            "p_lo": 0.4
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.6,
+            "p_lo": 0.5
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.7,
+            "p_lo": 0.6
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.8,
+            "p_lo": 0.7
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 0.9,
+            "p_lo": 0.8
+          },
+          {
+            "checks": 0,
+            "happened": 0,
+            "p_hi": 1,
+            "p_lo": 0.9
+          }
+        ],
+        "window": {
+          "end": 1796688000,
+          "start": 1765152000
+        },
+        "winkler": {
+          "80": {
+            "ewma": null,
+            "main": 0.04425164590644506,
+            "naive": null,
+            "ratio_ewma": null,
+            "ratio_naive": null
+          },
+          "90": {
+            "ewma": null,
+            "main": 0.06330891492004684,
+            "naive": null,
+            "ratio_ewma": null,
+            "ratio_naive": null
+          }
+        }
+      },
+      "8h": {
+        "N": 990,
+        "T1": {
+          "N": 990,
+          "n": 3,
+          "pass": null,
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T2": {
+          "N": 990,
+          "n": 3,
+          "pass": null,
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T3": {
+          "N": 990,
+          "n": 3,
+          "pass": null,
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T4": {
+          "N": 990,
+          "n": 3,
+          "pass": null,
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T5": {
+          "N": 990,
+          "n": 3,
+          "pass": null,
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "T6": {
+          "N": 990,
+          "n": 0,
+          "pass": null,
+          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+        },
+        "backtest": {
+          "80": {
+            "dq_p": null,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.464475
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.464475
+              }
+            },
+            "kupiec_p": 0.24723487870480426
+          },
+          "90": {
+            "dq_p": null,
+            "e": {
+              "hi": {
+                "alarm": false,
+                "e": 0.648246875
+              },
+              "lo": {
+                "alarm": false,
+                "e": 0.648246875
+              }
+            },
+            "kupiec_p": 0.4265629852877594
+          }
+        },
+        "drift_at": null,
+        "held80": {
+          "count": 3,
+          "range": [
+            1,
+            3
+          ],
+          "share": 1
+        },
+        "held90": {
+          "count": 3,
+          "range": [
+            1,
+            3
+          ],
+          "share": 1
+        },
+        "misses": {
+          "80": {
+            "hi": 0,
+            "lo": 0
+          },
+          "90": {
+            "hi": 0,
+            "lo": 0
+          }
+        },
+        "n": 3,
+        "stale_hidden": 0,
+        "stale_share": 0,
+        "thirds": {
+          "calm": {
+            "held80": 1,
             "held90": 1,
             "misses": {
               "80": {
-                "hi": 1,
+                "hi": 0,
                 "lo": 0
               },
               "90": {
@@ -1796,427 +2919,26 @@
                 "lo": 0
               }
             },
-            "n": 3
-          }
-        },
-        "touch_bins": [
-          {
-            "checks": 41,
-            "happened": 2,
-            "p_hi": 0.1,
-            "p_lo": 0
-          },
-          {
-            "checks": 17,
-            "happened": 4,
-            "p_hi": 0.2,
-            "p_lo": 0.1
-          },
-          {
-            "checks": 12,
-            "happened": 3,
-            "p_hi": 0.3,
-            "p_lo": 0.2
-          },
-          {
-            "checks": 10,
-            "happened": 3,
-            "p_hi": 0.4,
-            "p_lo": 0.3
-          },
-          {
-            "checks": 10,
-            "happened": 2,
-            "p_hi": 0.5,
-            "p_lo": 0.4
-          },
-          {
-            "checks": 12,
-            "happened": 7,
-            "p_hi": 0.6,
-            "p_lo": 0.5
-          },
-          {
-            "checks": 11,
-            "happened": 5,
-            "p_hi": 0.7,
-            "p_lo": 0.6
-          },
-          {
-            "checks": 11,
-            "happened": 10,
-            "p_hi": 0.8,
-            "p_lo": 0.7
-          },
-          {
-            "checks": 8,
-            "happened": 5,
-            "p_hi": 0.9,
-            "p_lo": 0.8
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 1,
-            "p_lo": 0.9
-          }
-        ],
-        "window": {
-          "end": 1796601600,
-          "start": 1765065600
-        },
-        "winkler": {
-          "80": {
-            "ewma": 0.22795177703024425,
-            "main": 0.21770563952890062,
-            "naive": 0.24485140382205053,
-            "ratio_ewma": 0.9550512935901168,
-            "ratio_naive": 0.8891337200056304
-          },
-          "90": {
-            "ewma": 0.3471115528980705,
-            "main": 0.3011547422804736,
-            "naive": 0.3944336462417654,
-            "ratio_ewma": 0.8676021865769126,
-            "ratio_naive": 0.7635117976114109
-          }
-        }
-      },
-      "8h": {
-        "N": 990,
-        "T1": {
-          "N": 990,
-          "n": 35,
-          "pass": null,
-          "text": "not enough checks yet (35 of 990)"
-        },
-        "T2": {
-          "N": 990,
-          "n": 35,
-          "pass": null,
-          "text": "not enough checks yet (35 of 990)"
-        },
-        "T3": {
-          "N": 990,
-          "n": 35,
-          "pass": null,
-          "text": "not enough checks yet (35 of 990)"
-        },
-        "T4": {
-          "N": 990,
-          "n": 35,
-          "pass": null,
-          "text": "not enough checks yet (35 of 990)"
-        },
-        "T5": {
-          "N": 990,
-          "n": 35,
-          "pass": null,
-          "text": "not enough checks yet (35 of 990)"
-        },
-        "T6": {
-          "N": 990,
-          "n": 35,
-          "pass": null,
-          "text": "not enough checks yet (35 of 990)"
-        },
-        "backtest": {
-          "80": {
-            "dq_p": 0.03972443080982209,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 2.1039595491527474
-              },
-              "lo": {
-                "alarm": false,
-                "e": 0.5277867618647129
-              }
-            },
-            "kupiec_p": 0.048654246437107924
-          },
-          "90": {
-            "dq_p": 0.9078328410419012,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 0.20953217893827386
-              },
-              "lo": {
-                "alarm": false,
-                "e": 0.3835497741041386
-              }
-            },
-            "kupiec_p": 0.7732845974547446
-          }
-        },
-        "drift_at": null,
-        "held80": {
-          "count": 23,
-          "range": [
-            23,
-            32
-          ],
-          "share": 0.6571428571428571
-        },
-        "held90": {
-          "count": 32,
-          "range": [
-            28,
-            35
-          ],
-          "share": 0.9142857142857143
-        },
-        "misses": {
-          "80": {
-            "hi": 7,
-            "lo": 5
-          },
-          "90": {
-            "hi": 1,
-            "lo": 2
-          }
-        },
-        "n": 35,
-        "now_e": 1.0060148560427287,
-        "now_held80": 0.7414141414141414,
-        "now_held90": 0.8444444444444444,
-        "now_history_held80": 0.794300328827183,
-        "now_history_held90": 0.8841188649372793,
-        "now_history_windows": 1095,
-        "now_off": null,
-        "now_skipped": 3,
-        "now_windows": 33,
-        "stale_hidden": 0,
-        "stale_share": 0.11428571428571428,
-        "thirds": {
-          "calm": {
-            "held80": 0.6666666666666666,
-            "held90": 0.9166666666666666,
-            "misses": {
-              "80": {
-                "hi": 2,
-                "lo": 2
-              },
-              "90": {
-                "hi": 0,
-                "lo": 1
-              }
-            },
-            "n": 12
+            "n": 1
           },
           "medium": {
-            "held80": 0.8333333333333334,
-            "held90": 0.9166666666666666,
+            "held80": 1,
+            "held90": 1,
             "misses": {
               "80": {
                 "hi": 0,
-                "lo": 2
+                "lo": 0
               },
               "90": {
                 "hi": 0,
-                "lo": 1
+                "lo": 0
               }
             },
-            "n": 12
+            "n": 1
           },
           "wild": {
-            "held80": 0.45454545454545453,
-            "held90": 0.9090909090909091,
-            "misses": {
-              "80": {
-                "hi": 5,
-                "lo": 1
-              },
-              "90": {
-                "hi": 1,
-                "lo": 0
-              }
-            },
-            "n": 11
-          }
-        },
-        "touch_bins": [
-          {
-            "checks": 215,
-            "happened": 8,
-            "p_hi": 0.1,
-            "p_lo": 0
-          },
-          {
-            "checks": 50,
-            "happened": 10,
-            "p_hi": 0.2,
-            "p_lo": 0.1
-          },
-          {
-            "checks": 34,
-            "happened": 11,
-            "p_hi": 0.3,
-            "p_lo": 0.2
-          },
-          {
-            "checks": 25,
-            "happened": 4,
-            "p_hi": 0.4,
-            "p_lo": 0.3
-          },
-          {
-            "checks": 32,
-            "happened": 21,
-            "p_hi": 0.5,
-            "p_lo": 0.4
-          },
-          {
-            "checks": 26,
-            "happened": 16,
-            "p_hi": 0.6,
-            "p_lo": 0.5
-          },
-          {
-            "checks": 23,
-            "happened": 13,
-            "p_hi": 0.7,
-            "p_lo": 0.6
-          },
-          {
-            "checks": 15,
-            "happened": 10,
-            "p_hi": 0.8,
-            "p_lo": 0.7
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.9,
-            "p_lo": 0.8
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 1,
-            "p_lo": 0.9
-          }
-        ],
-        "window": {
-          "end": 1796601600,
-          "start": 1765065600
-        },
-        "winkler": {
-          "80": {
-            "ewma": 0.11494404429343678,
-            "main": 0.10370041137956693,
-            "naive": 0.12022828881715407,
-            "ratio_ewma": 0.9021816834183565,
-            "ratio_naive": 0.8625292133806951
-          },
-          "90": {
-            "ewma": 0.1432031476314601,
-            "main": 0.12854232878570032,
-            "naive": 0.15213781402541793,
-            "ratio_ewma": 0.8976222304589975,
-            "ratio_naive": 0.8449071626875388
-          }
-        }
-      }
-    },
-    "XAG": {
-      "24h": {
-        "N": 330,
-        "T1": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T2": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T3": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T4": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T5": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T6": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "backtest": {
-          "80": {
-            "dq_p": null,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 1
-              },
-              "lo": {
-                "alarm": false,
-                "e": 1
-              }
-            },
-            "kupiec_p": null
-          },
-          "90": {
-            "dq_p": null,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 1
-              },
-              "lo": {
-                "alarm": false,
-                "e": 1
-              }
-            },
-            "kupiec_p": null
-          }
-        },
-        "drift_at": null,
-        "held80": {
-          "count": 0,
-          "range": null,
-          "share": null
-        },
-        "held90": {
-          "count": 0,
-          "range": null,
-          "share": null
-        },
-        "misses": {
-          "80": {
-            "hi": 0,
-            "lo": 0
-          },
-          "90": {
-            "hi": 0,
-            "lo": 0
-          }
-        },
-        "n": 0,
-        "stale_hidden": 0,
-        "stale_share": null,
-        "thirds": {
-          "calm": {
-            "held80": null,
-            "held90": null,
+            "held80": 1,
+            "held90": 1,
             "misses": {
               "80": {
                 "hi": 0,
@@ -2227,37 +2949,7 @@
                 "lo": 0
               }
             },
-            "n": 0
-          },
-          "medium": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          },
-          "wild": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
+            "n": 1
           }
         },
         "touch_bins": [
@@ -2323,688 +3015,20 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
             "ewma": null,
-            "main": null,
+            "main": 0.030190248265019214,
             "naive": null,
             "ratio_ewma": null,
             "ratio_naive": null
           },
           "90": {
             "ewma": null,
-            "main": null,
-            "naive": null,
-            "ratio_ewma": null,
-            "ratio_naive": null
-          }
-        }
-      },
-      "8h": {
-        "N": 990,
-        "T1": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T2": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T3": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T4": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T5": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T6": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "backtest": {
-          "80": {
-            "dq_p": null,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 1
-              },
-              "lo": {
-                "alarm": false,
-                "e": 1
-              }
-            },
-            "kupiec_p": null
-          },
-          "90": {
-            "dq_p": null,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 1
-              },
-              "lo": {
-                "alarm": false,
-                "e": 1
-              }
-            },
-            "kupiec_p": null
-          }
-        },
-        "drift_at": null,
-        "held80": {
-          "count": 0,
-          "range": null,
-          "share": null
-        },
-        "held90": {
-          "count": 0,
-          "range": null,
-          "share": null
-        },
-        "misses": {
-          "80": {
-            "hi": 0,
-            "lo": 0
-          },
-          "90": {
-            "hi": 0,
-            "lo": 0
-          }
-        },
-        "n": 0,
-        "stale_hidden": 0,
-        "stale_share": null,
-        "thirds": {
-          "calm": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          },
-          "medium": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          },
-          "wild": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          }
-        },
-        "touch_bins": [
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.1,
-            "p_lo": 0
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.2,
-            "p_lo": 0.1
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.3,
-            "p_lo": 0.2
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.4,
-            "p_lo": 0.3
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.5,
-            "p_lo": 0.4
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.6,
-            "p_lo": 0.5
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.7,
-            "p_lo": 0.6
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.8,
-            "p_lo": 0.7
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.9,
-            "p_lo": 0.8
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 1,
-            "p_lo": 0.9
-          }
-        ],
-        "window": {
-          "end": 1796601600,
-          "start": 1765065600
-        },
-        "winkler": {
-          "80": {
-            "ewma": null,
-            "main": null,
-            "naive": null,
-            "ratio_ewma": null,
-            "ratio_naive": null
-          },
-          "90": {
-            "ewma": null,
-            "main": null,
-            "naive": null,
-            "ratio_ewma": null,
-            "ratio_naive": null
-          }
-        }
-      }
-    },
-    "XAU": {
-      "24h": {
-        "N": 330,
-        "T1": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T2": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T3": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T4": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T5": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T6": {
-          "N": 330,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "backtest": {
-          "80": {
-            "dq_p": null,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 1
-              },
-              "lo": {
-                "alarm": false,
-                "e": 1
-              }
-            },
-            "kupiec_p": null
-          },
-          "90": {
-            "dq_p": null,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 1
-              },
-              "lo": {
-                "alarm": false,
-                "e": 1
-              }
-            },
-            "kupiec_p": null
-          }
-        },
-        "drift_at": null,
-        "held80": {
-          "count": 0,
-          "range": null,
-          "share": null
-        },
-        "held90": {
-          "count": 0,
-          "range": null,
-          "share": null
-        },
-        "misses": {
-          "80": {
-            "hi": 0,
-            "lo": 0
-          },
-          "90": {
-            "hi": 0,
-            "lo": 0
-          }
-        },
-        "n": 0,
-        "stale_hidden": 0,
-        "stale_share": null,
-        "thirds": {
-          "calm": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          },
-          "medium": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          },
-          "wild": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          }
-        },
-        "touch_bins": [
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.1,
-            "p_lo": 0
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.2,
-            "p_lo": 0.1
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.3,
-            "p_lo": 0.2
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.4,
-            "p_lo": 0.3
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.5,
-            "p_lo": 0.4
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.6,
-            "p_lo": 0.5
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.7,
-            "p_lo": 0.6
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.8,
-            "p_lo": 0.7
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.9,
-            "p_lo": 0.8
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 1,
-            "p_lo": 0.9
-          }
-        ],
-        "window": {
-          "end": 1796601600,
-          "start": 1765065600
-        },
-        "winkler": {
-          "80": {
-            "ewma": null,
-            "main": null,
-            "naive": null,
-            "ratio_ewma": null,
-            "ratio_naive": null
-          },
-          "90": {
-            "ewma": null,
-            "main": null,
-            "naive": null,
-            "ratio_ewma": null,
-            "ratio_naive": null
-          }
-        }
-      },
-      "8h": {
-        "N": 990,
-        "T1": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T2": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T3": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T4": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T5": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "T6": {
-          "N": 990,
-          "n": 0,
-          "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
-        },
-        "backtest": {
-          "80": {
-            "dq_p": null,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 1
-              },
-              "lo": {
-                "alarm": false,
-                "e": 1
-              }
-            },
-            "kupiec_p": null
-          },
-          "90": {
-            "dq_p": null,
-            "e": {
-              "hi": {
-                "alarm": false,
-                "e": 1
-              },
-              "lo": {
-                "alarm": false,
-                "e": 1
-              }
-            },
-            "kupiec_p": null
-          }
-        },
-        "drift_at": null,
-        "held80": {
-          "count": 0,
-          "range": null,
-          "share": null
-        },
-        "held90": {
-          "count": 0,
-          "range": null,
-          "share": null
-        },
-        "misses": {
-          "80": {
-            "hi": 0,
-            "lo": 0
-          },
-          "90": {
-            "hi": 0,
-            "lo": 0
-          }
-        },
-        "n": 0,
-        "stale_hidden": 0,
-        "stale_share": null,
-        "thirds": {
-          "calm": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          },
-          "medium": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          },
-          "wild": {
-            "held80": null,
-            "held90": null,
-            "misses": {
-              "80": {
-                "hi": 0,
-                "lo": 0
-              },
-              "90": {
-                "hi": 0,
-                "lo": 0
-              }
-            },
-            "n": 0
-          }
-        },
-        "touch_bins": [
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.1,
-            "p_lo": 0
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.2,
-            "p_lo": 0.1
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.3,
-            "p_lo": 0.2
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.4,
-            "p_lo": 0.3
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.5,
-            "p_lo": 0.4
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.6,
-            "p_lo": 0.5
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.7,
-            "p_lo": 0.6
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.8,
-            "p_lo": 0.7
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 0.9,
-            "p_lo": 0.8
-          },
-          {
-            "checks": 0,
-            "happened": 0,
-            "p_hi": 1,
-            "p_lo": 0.9
-          }
-        ],
-        "window": {
-          "end": 1796601600,
-          "start": 1765065600
-        },
-        "winkler": {
-          "80": {
-            "ewma": null,
-            "main": null,
-            "naive": null,
-            "ratio_ewma": null,
-            "ratio_naive": null
-          },
-          "90": {
-            "ewma": null,
-            "main": null,
+            "main": 0.04157508956884935,
             "naive": null,
             "ratio_ewma": null,
             "ratio_naive": null
@@ -3017,33 +3041,33 @@
         "N": 330,
         "T1": {
           "N": 330,
-          "n": 0,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T2": {
           "N": 330,
-          "n": 0,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T3": {
           "N": 330,
-          "n": 0,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T4": {
           "N": 330,
-          "n": 0,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T5": {
           "N": 330,
-          "n": 0,
+          "n": 1,
           "pass": null,
-          "text": "not enough checks yet (0 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (1 of 330): the verdict needs 330 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T6": {
           "N": 330,
@@ -3057,44 +3081,50 @@
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 1
+                "e": 3.79
               },
               "lo": {
                 "alarm": false,
-                "e": 1
+                "e": 0.6899999999999998
               }
             },
-            "kupiec_p": null
+            "kupiec_p": 0.07279360606363297
           },
           "90": {
             "dq_p": null,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 1
+                "e": 0.8450000000000002
               },
               "lo": {
                 "alarm": false,
-                "e": 1
+                "e": 0.8450000000000002
               }
             },
-            "kupiec_p": null
+            "kupiec_p": 0.6462028531649444
           }
         },
         "drift_at": null,
         "held80": {
           "count": 0,
-          "range": null,
-          "share": null
+          "range": [
+            0,
+            1
+          ],
+          "share": 0
         },
         "held90": {
-          "count": 0,
-          "range": null,
-          "share": null
+          "count": 1,
+          "range": [
+            0,
+            1
+          ],
+          "share": 1
         },
         "misses": {
           "80": {
-            "hi": 0,
+            "hi": 1,
             "lo": 0
           },
           "90": {
@@ -3102,16 +3132,16 @@
             "lo": 0
           }
         },
-        "n": 0,
+        "n": 1,
         "stale_hidden": 0,
-        "stale_share": null,
+        "stale_share": 0,
         "thirds": {
           "calm": {
-            "held80": null,
-            "held90": null,
+            "held80": 0,
+            "held90": 1,
             "misses": {
               "80": {
-                "hi": 0,
+                "hi": 1,
                 "lo": 0
               },
               "90": {
@@ -3119,7 +3149,7 @@
                 "lo": 0
               }
             },
-            "n": 0
+            "n": 1
           },
           "medium": {
             "held80": null,
@@ -3215,20 +3245,20 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
             "ewma": null,
-            "main": null,
+            "main": 0.10301330089151578,
             "naive": null,
             "ratio_ewma": null,
             "ratio_naive": null
           },
           "90": {
             "ewma": null,
-            "main": null,
+            "main": 0.050910908088457205,
             "naive": null,
             "ratio_ewma": null,
             "ratio_naive": null
@@ -3239,33 +3269,33 @@
         "N": 990,
         "T1": {
           "N": 990,
-          "n": 0,
+          "n": 3,
           "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T2": {
           "N": 990,
-          "n": 0,
+          "n": 3,
           "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T3": {
           "N": 990,
-          "n": 0,
+          "n": 3,
           "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T4": {
           "N": 990,
-          "n": 0,
+          "n": 3,
           "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T5": {
           "N": 990,
-          "n": 0,
+          "n": 3,
           "pass": null,
-          "text": "not enough checks yet (0 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
+          "text": "not enough checks yet (3 of 990): the verdict needs 990 checks, while a range shows from 30 checks, or from the first live check when it is labelled New"
         },
         "T6": {
           "N": 990,
@@ -3279,44 +3309,50 @@
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 1
+                "e": 1.3247250000000002
               },
               "lo": {
                 "alarm": false,
-                "e": 1
+                "e": 0.464475
               }
             },
-            "kupiec_p": null
+            "kupiec_p": 0.5887089405818118
           },
           "90": {
             "dq_p": null,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 1
+                "e": 0.648246875
               },
               "lo": {
                 "alarm": false,
-                "e": 1
+                "e": 0.648246875
               }
             },
-            "kupiec_p": null
+            "kupiec_p": 0.4265629852877594
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 0,
-          "range": null,
-          "share": null
+          "count": 2,
+          "range": [
+            1,
+            3
+          ],
+          "share": 0.6666666666666666
         },
         "held90": {
-          "count": 0,
-          "range": null,
-          "share": null
+          "count": 3,
+          "range": [
+            1,
+            3
+          ],
+          "share": 1
         },
         "misses": {
           "80": {
-            "hi": 0,
+            "hi": 1,
             "lo": 0
           },
           "90": {
@@ -3324,13 +3360,13 @@
             "lo": 0
           }
         },
-        "n": 0,
+        "n": 3,
         "stale_hidden": 0,
-        "stale_share": null,
+        "stale_share": 0,
         "thirds": {
           "calm": {
-            "held80": null,
-            "held90": null,
+            "held80": 1,
+            "held90": 1,
             "misses": {
               "80": {
                 "hi": 0,
@@ -3341,14 +3377,14 @@
                 "lo": 0
               }
             },
-            "n": 0
+            "n": 1
           },
           "medium": {
-            "held80": null,
-            "held90": null,
+            "held80": 0,
+            "held90": 1,
             "misses": {
               "80": {
-                "hi": 0,
+                "hi": 1,
                 "lo": 0
               },
               "90": {
@@ -3356,11 +3392,11 @@
                 "lo": 0
               }
             },
-            "n": 0
+            "n": 1
           },
           "wild": {
-            "held80": null,
-            "held90": null,
+            "held80": 1,
+            "held90": 1,
             "misses": {
               "80": {
                 "hi": 0,
@@ -3371,7 +3407,7 @@
                 "lo": 0
               }
             },
-            "n": 0
+            "n": 1
           }
         },
         "touch_bins": [
@@ -3437,20 +3473,20 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
             "ewma": null,
-            "main": null,
+            "main": 0.04176238801558568,
             "naive": null,
             "ratio_ewma": null,
             "ratio_naive": null
           },
           "90": {
             "ewma": null,
-            "main": null,
+            "main": 0.03967687028752027,
             "naive": null,
             "ratio_ewma": null,
             "ratio_naive": null
@@ -3463,86 +3499,86 @@
         "N": 330,
         "T1": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T2": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T3": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T4": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T5": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "T6": {
           "N": 330,
-          "n": 11,
+          "n": 12,
           "pass": null,
-          "text": "not enough checks yet (11 of 330)"
+          "text": "not enough checks yet (12 of 330)"
         },
         "backtest": {
           "80": {
-            "dq_p": 0.27715915804125935,
+            "dq_p": 0.2570825562533795,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.19442760506529197
+                "e": 0.17873717746232737
               },
               "lo": {
                 "alarm": false,
-                "e": 0.7978465621991984
+                "e": 0.6974680974635384
               }
             },
-            "kupiec_p": 0.8787552678517773
+            "kupiec_p": 0.767827357998647
           },
           "90": {
-            "dq_p": 0.01708066834686677,
+            "dq_p": 0.01636144834919632,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.34581187703629734
+                "e": 0.32633684580845757
               },
               "lo": {
                 "alarm": false,
-                "e": 2.2449524841163933
+                "e": 1.9638388048525441
               }
             },
-            "kupiec_p": 0.4110489376828138
+            "kupiec_p": 0.477712140062702
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 9,
+          "count": 10,
           "range": [
-            6,
-            11
+            7,
+            12
           ],
-          "share": 0.8181818181818182
+          "share": 0.8333333333333334
         },
         "held90": {
-          "count": 9,
+          "count": 10,
           "range": [
             8,
-            11
+            12
           ],
-          "share": 0.8181818181818182
+          "share": 0.8333333333333334
         },
         "misses": {
           "80": {
@@ -3554,7 +3590,7 @@
             "lo": 2
           }
         },
-        "n": 11,
+        "n": 12,
         "now_bins": [
           {
             "checks": 2939,
@@ -3621,7 +3657,7 @@
         "now_chance_windows": 5,
         "now_chances_e": 0.9994810900010407,
         "now_chances_off": null,
-        "now_chances_skipped": 7,
+        "now_chances_skipped": 8,
         "now_history_bins": [
           {
             "checks": 220044,
@@ -3686,7 +3722,7 @@
         ],
         "now_stale_skill": 0.2405698113247361,
         "stale_hidden": 0,
-        "stale_share": 0.36363636363636365,
+        "stale_share": 0.3333333333333333,
         "thirds": {
           "calm": {
             "held80": 0.5,
@@ -3731,30 +3767,30 @@
                 "lo": 0
               }
             },
-            "n": 3
+            "n": 4
           }
         },
         "touch_bins": [
           {
-            "checks": 45,
+            "checks": 47,
             "happened": 3,
             "p_hi": 0.1,
             "p_lo": 0
           },
           {
-            "checks": 16,
+            "checks": 18,
             "happened": 1,
             "p_hi": 0.2,
             "p_lo": 0.1
           },
           {
-            "checks": 14,
-            "happened": 3,
+            "checks": 15,
+            "happened": 4,
             "p_hi": 0.3,
             "p_lo": 0.2
           },
           {
-            "checks": 8,
+            "checks": 9,
             "happened": 2,
             "p_hi": 0.4,
             "p_lo": 0.3
@@ -3766,14 +3802,14 @@
             "p_lo": 0.4
           },
           {
-            "checks": 10,
-            "happened": 6,
+            "checks": 12,
+            "happened": 7,
             "p_hi": 0.6,
             "p_lo": 0.5
           },
           {
-            "checks": 9,
-            "happened": 5,
+            "checks": 11,
+            "happened": 6,
             "p_hi": 0.7,
             "p_lo": 0.6
           },
@@ -3784,8 +3820,8 @@
             "p_lo": 0.7
           },
           {
-            "checks": 4,
-            "happened": 2,
+            "checks": 6,
+            "happened": 3,
             "p_hi": 0.9,
             "p_lo": 0.8
           },
@@ -3797,23 +3833,23 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
-            "ewma": 0.22086553640553647,
-            "main": 0.21506369312248153,
-            "naive": 0.21803297934538293,
-            "ratio_ewma": 0.9737313327489806,
-            "ratio_naive": 0.9863814812244628
+            "ewma": 0.21108684092570304,
+            "main": 0.2071735014297956,
+            "naive": 0.206630491635913,
+            "ratio_ewma": 0.9814609973850297,
+            "ratio_naive": 1.0026279267381284
           },
           "90": {
-            "ewma": 0.3555058543806361,
-            "main": 0.3275538146809365,
-            "naive": 0.2798703226687953,
-            "ratio_ewma": 0.9213738976299061,
-            "ratio_naive": 1.1703770930673878
+            "ewma": 0.3381730249997552,
+            "main": 0.3148448765699512,
+            "naive": 0.2674540257824252,
+            "ratio_ewma": 0.9310171222857858,
+            "ratio_naive": 1.1771925124285794
           }
         }
       },
@@ -3821,86 +3857,86 @@
         "N": 990,
         "T1": {
           "N": 990,
-          "n": 34,
+          "n": 37,
           "pass": null,
-          "text": "not enough checks yet (34 of 990)"
+          "text": "not enough checks yet (37 of 990)"
         },
         "T2": {
           "N": 990,
-          "n": 34,
+          "n": 37,
           "pass": null,
-          "text": "not enough checks yet (34 of 990)"
+          "text": "not enough checks yet (37 of 990)"
         },
         "T3": {
           "N": 990,
-          "n": 34,
+          "n": 37,
           "pass": null,
-          "text": "not enough checks yet (34 of 990)"
+          "text": "not enough checks yet (37 of 990)"
         },
         "T4": {
           "N": 990,
-          "n": 34,
+          "n": 37,
           "pass": null,
-          "text": "not enough checks yet (34 of 990)"
+          "text": "not enough checks yet (37 of 990)"
         },
         "T5": {
           "N": 990,
-          "n": 34,
+          "n": 37,
           "pass": null,
-          "text": "not enough checks yet (34 of 990)"
+          "text": "not enough checks yet (37 of 990)"
         },
         "T6": {
           "N": 990,
-          "n": 34,
+          "n": 37,
           "pass": null,
-          "text": "not enough checks yet (34 of 990)"
+          "text": "not enough checks yet (37 of 990)"
         },
         "backtest": {
           "80": {
-            "dq_p": 0.050177960882362496,
+            "dq_p": 0.10867563362087806,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.3154895046828008
+                "e": 0.25104010353757333
               },
               "lo": {
                 "alarm": false,
-                "e": 0.31548950468280096
+                "e": 0.2510401035375734
               }
             },
-            "kupiec_p": 0.6142444806160943
+            "kupiec_p": 0.807081943880702
           },
           "90": {
-            "dq_p": 0.3840965844112981,
+            "dq_p": 0.36094476555279614,
             "e": {
               "hi": {
                 "alarm": false,
-                "e": 0.12519318342561064
+                "e": 0.11246427792803002
               },
               "lo": {
                 "alarm": false,
-                "e": 0.8031938496055445
+                "e": 0.6775157269368158
               }
             },
-            "kupiec_p": 0.815864308652196
+            "kupiec_p": 0.6925959237780418
           }
         },
         "drift_at": null,
         "held80": {
-          "count": 26,
+          "count": 29,
           "range": [
-            22,
-            31
-          ],
-          "share": 0.7647058823529411
-        },
-        "held90": {
-          "count": 31,
-          "range": [
-            27,
+            25,
             34
           ],
-          "share": 0.9117647058823529
+          "share": 0.7837837837837838
+        },
+        "held90": {
+          "count": 34,
+          "range": [
+            29,
+            36
+          ],
+          "share": 0.918918918918919
         },
         "misses": {
           "80": {
@@ -3912,51 +3948,51 @@
             "lo": 3
           }
         },
-        "n": 34,
-        "now_e": 1.0638968620249316,
-        "now_held80": 0.7218390804597701,
-        "now_held90": 0.8229885057471265,
+        "n": 37,
+        "now_e": 1.046613088314619,
+        "now_held80": 0.73125,
+        "now_held90": 0.8375,
         "now_history_held80": 0.7722705961152043,
         "now_history_held90": 0.882664555805882,
         "now_history_windows": 1095,
         "now_off": null,
         "now_skipped": 7,
-        "now_windows": 29,
+        "now_windows": 32,
         "stale_hidden": 0,
-        "stale_share": 0.08823529411764706,
+        "stale_share": 0.08108108108108109,
         "thirds": {
           "calm": {
-            "held80": 0.8333333333333334,
-            "held90": 0.8333333333333334,
+            "held80": 0.7692307692307693,
+            "held90": 0.8461538461538461,
             "misses": {
               "80": {
-                "hi": 0,
+                "hi": 1,
                 "lo": 2
               },
               "90": {
                 "hi": 0,
                 "lo": 2
+              }
+            },
+            "n": 13
+          },
+          "medium": {
+            "held80": 0.9166666666666666,
+            "held90": 0.9166666666666666,
+            "misses": {
+              "80": {
+                "hi": 0,
+                "lo": 1
+              },
+              "90": {
+                "hi": 0,
+                "lo": 1
               }
             },
             "n": 12
           },
-          "medium": {
-            "held80": 0.8181818181818182,
-            "held90": 0.9090909090909091,
-            "misses": {
-              "80": {
-                "hi": 1,
-                "lo": 1
-              },
-              "90": {
-                "hi": 0,
-                "lo": 1
-              }
-            },
-            "n": 11
-          },
           "wild": {
-            "held80": 0.6363636363636364,
+            "held80": 0.6666666666666666,
             "held90": 1,
             "misses": {
               "80": {
@@ -3968,55 +4004,55 @@
                 "lo": 0
               }
             },
-            "n": 11
+            "n": 12
           }
         },
         "touch_bins": [
           {
-            "checks": 225,
+            "checks": 239,
             "happened": 7,
             "p_hi": 0.1,
             "p_lo": 0
           },
           {
-            "checks": 43,
-            "happened": 5,
+            "checks": 48,
+            "happened": 6,
             "p_hi": 0.2,
             "p_lo": 0.1
           },
           {
-            "checks": 35,
+            "checks": 36,
             "happened": 10,
             "p_hi": 0.3,
             "p_lo": 0.2
           },
           {
-            "checks": 34,
-            "happened": 14,
+            "checks": 40,
+            "happened": 16,
             "p_hi": 0.4,
             "p_lo": 0.3
           },
           {
-            "checks": 21,
-            "happened": 13,
+            "checks": 23,
+            "happened": 14,
             "p_hi": 0.5,
             "p_lo": 0.4
           },
           {
-            "checks": 21,
-            "happened": 12,
+            "checks": 23,
+            "happened": 13,
             "p_hi": 0.6,
             "p_lo": 0.5
           },
           {
-            "checks": 23,
-            "happened": 17,
+            "checks": 25,
+            "happened": 18,
             "p_hi": 0.7,
             "p_lo": 0.6
           },
           {
-            "checks": 6,
-            "happened": 5,
+            "checks": 10,
+            "happened": 8,
             "p_hi": 0.8,
             "p_lo": 0.7
           },
@@ -4034,23 +4070,23 @@
           }
         ],
         "window": {
-          "end": 1796601600,
-          "start": 1765065600
+          "end": 1796688000,
+          "start": 1765152000
         },
         "winkler": {
           "80": {
-            "ewma": 0.09900107832073485,
-            "main": 0.08368193921155874,
-            "naive": 0.09612813301474685,
-            "ratio_ewma": 0.8452629065357599,
-            "ratio_naive": 0.8705249606660024
+            "ewma": 0.09537047348016373,
+            "main": 0.08255398787488522,
+            "naive": 0.09407565794788929,
+            "ratio_ewma": 0.8656136942851161,
+            "ratio_naive": 0.8775276163427292
           },
           "90": {
-            "ewma": 0.12034280472522578,
-            "main": 0.10171684360925319,
-            "naive": 0.11876900153216609,
-            "ratio_ewma": 0.8452258017544086,
-            "ratio_naive": 0.8564258543649146
+            "ewma": 0.11694334421253004,
+            "main": 0.10142437701043332,
+            "naive": 0.11621239088025591,
+            "ratio_ewma": 0.8672949939425973,
+            "ratio_naive": 0.8727501107428379
           }
         }
       }
@@ -4071,58 +4107,58 @@
       "by": {
         "BTC": {
           "24h": {
-            "held80": 0.7272727272727273,
-            "held90": 0.8181818181818182,
+            "held80": 0.75,
+            "held90": 0.8333333333333334,
             "main": {
-              "held80": 0.6363636363636364,
-              "held90": 0.8181818181818182,
-              "winkler80": 0.2510374952594681,
-              "winkler90": 0.3582177197248572
+              "held80": 0.6666666666666666,
+              "held90": 0.8333333333333334,
+              "winkler80": 0.2414819146089353,
+              "winkler90": 0.34460212943300056
             },
-            "n": 11,
-            "winkler80": 0.26166671003415387,
-            "winkler90": 0.3944361335293877
+            "n": 12,
+            "winkler80": 0.24984993991413737,
+            "winkler90": 0.3763130818948164
           },
           "8h": {
-            "held80": 0.6571428571428571,
-            "held90": 0.8,
+            "held80": 0.6578947368421053,
+            "held90": 0.8157894736842105,
             "main": {
-              "held80": 0.7428571428571429,
-              "held90": 0.9142857142857143,
-              "winkler80": 0.09736643622103594,
-              "winkler90": 0.1261471903584238
+              "held80": 0.7631578947368421,
+              "held90": 0.9210526315789473,
+              "winkler80": 0.09594614245148851,
+              "winkler90": 0.12471398162245684
             },
-            "n": 35,
-            "winkler80": 0.11525011725003154,
-            "winkler90": 0.15889853748282387
+            "n": 38,
+            "winkler80": 0.11148568722208467,
+            "winkler90": 0.15287524323551285
           }
         },
         "ETH": {
           "24h": {
-            "held80": 0.7272727272727273,
-            "held90": 0.8181818181818182,
+            "held80": 0.75,
+            "held90": 0.8333333333333334,
             "main": {
-              "held80": 0.7272727272727273,
-              "held90": 0.9090909090909091,
-              "winkler80": 0.18507132116082825,
-              "winkler90": 0.21848924134642242
+              "held80": 0.75,
+              "held90": 0.9166666666666666,
+              "winkler80": 0.1810779830757785,
+              "winkler90": 0.21706241754678623
             },
-            "n": 11,
-            "winkler80": 0.20037421816736034,
-            "winkler90": 0.27032733774601875
+            "n": 12,
+            "winkler80": 0.19244896650432433,
+            "winkler90": 0.2606634760917535
           },
           "8h": {
-            "held80": 0.6571428571428571,
-            "held90": 0.8285714285714286,
+            "held80": 0.6578947368421053,
+            "held90": 0.8421052631578947,
             "main": {
-              "held80": 0.7714285714285715,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.10688176098274342,
-              "winkler90": 0.13822317660259056
+              "held80": 0.7631578947368421,
+              "held90": 0.8421052631578947,
+              "winkler80": 0.10718749219398001,
+              "winkler90": 0.13541315889030062
             },
-            "n": 35,
-            "winkler80": 0.1141372223559707,
-            "winkler90": 0.15409251472073837
+            "n": 38,
+            "winkler80": 0.11283727353612372,
+            "winkler90": 0.14887893821329543
           }
         },
         "NEAR": {
@@ -4155,30 +4191,30 @@
         },
         "SOL": {
           "24h": {
-            "held80": 0.8181818181818182,
-            "held90": 0.9090909090909091,
+            "held80": 0.8333333333333334,
+            "held90": 0.9166666666666666,
             "main": {
-              "held80": 0.8181818181818182,
-              "held90": 0.9090909090909091,
-              "winkler80": 0.21770563952890062,
-              "winkler90": 0.3011547422804736
+              "held80": 0.8333333333333334,
+              "held90": 0.9166666666666666,
+              "winkler80": 0.2112326302156505,
+              "winkler90": 0.29180806852342056
             },
-            "n": 11,
-            "winkler80": 0.22795177703024425,
-            "winkler90": 0.3471115528980705
+            "n": 12,
+            "winkler80": 0.2193273659646967,
+            "winkler90": 0.3323027438684012
           },
           "8h": {
-            "held80": 0.6857142857142857,
-            "held90": 0.8,
+            "held80": 0.6842105263157895,
+            "held90": 0.8157894736842105,
             "main": {
-              "held80": 0.6571428571428571,
-              "held90": 0.9142857142857143,
-              "winkler80": 0.10370041137956693,
-              "winkler90": 0.12854232878570032
+              "held80": 0.6842105263157895,
+              "held90": 0.9210526315789473,
+              "winkler80": 0.10209560191928407,
+              "winkler90": 0.12749478034061
             },
-            "n": 35,
-            "winkler80": 0.11494404429343678,
-            "winkler90": 0.1432031476314601
+            "n": 38,
+            "winkler80": 0.11166938959017436,
+            "winkler90": 0.139309267852905
           }
         },
         "XAG": {
@@ -4267,30 +4303,30 @@
         },
         "XRP": {
           "24h": {
-            "held80": 0.8181818181818182,
-            "held90": 0.8181818181818182,
+            "held80": 0.8333333333333334,
+            "held90": 0.8333333333333334,
             "main": {
-              "held80": 0.8181818181818182,
-              "held90": 0.8181818181818182,
-              "winkler80": 0.21506369312248153,
-              "winkler90": 0.3275538146809365
+              "held80": 0.8333333333333334,
+              "held90": 0.8333333333333334,
+              "winkler80": 0.2071735014297956,
+              "winkler90": 0.3148448765699512
             },
-            "n": 11,
-            "winkler80": 0.22086553640553647,
-            "winkler90": 0.3555058543806361
+            "n": 12,
+            "winkler80": 0.21108684092570304,
+            "winkler90": 0.3381730249997552
           },
           "8h": {
-            "held80": 0.7058823529411765,
-            "held90": 0.7941176470588235,
+            "held80": 0.7297297297297297,
+            "held90": 0.8108108108108109,
             "main": {
-              "held80": 0.7647058823529411,
-              "held90": 0.9117647058823529,
-              "winkler80": 0.08368193921155874,
-              "winkler90": 0.10171684360925319
+              "held80": 0.7837837837837838,
+              "held90": 0.918918918918919,
+              "winkler80": 0.08255398787488522,
+              "winkler90": 0.10142437701043332
             },
-            "n": 34,
-            "winkler80": 0.09900107832073485,
-            "winkler90": 0.12034280472522578
+            "n": 37,
+            "winkler80": 0.09537047348016373,
+            "winkler90": 0.11694334421253004
           }
         }
       },
@@ -4312,73 +4348,73 @@
       "by": {
         "BTC": {
           "24h": {
-            "held80": 0.7272727272727273,
-            "held90": 0.7272727272727273,
+            "held80": 0.6666666666666666,
+            "held90": 0.6666666666666666,
             "main": {
-              "held80": 0.6363636363636364,
-              "held90": 0.8181818181818182,
-              "winkler80": 0.2510374952594681,
-              "winkler90": 0.3582177197248572
+              "held80": 0.6666666666666666,
+              "held90": 0.8333333333333334,
+              "winkler80": 0.2414819146089353,
+              "winkler90": 0.34460212943300056
             },
-            "n": 11,
-            "winkler80": 0.2704881536534926,
-            "winkler90": 0.44876046335735453
+            "n": 12,
+            "winkler80": 0.2567929853536396,
+            "winkler90": 0.4226182145424464
           },
           "8h": {
-            "held80": 0.5714285714285714,
-            "held90": 0.7714285714285715,
+            "held80": 0.5789473684210527,
+            "held90": 0.7631578947368421,
             "main": {
-              "held80": 0.7428571428571429,
-              "held90": 0.9142857142857143,
-              "winkler80": 0.09736643622103594,
-              "winkler90": 0.1261471903584238
+              "held80": 0.7631578947368421,
+              "held90": 0.9210526315789473,
+              "winkler80": 0.09594614245148851,
+              "winkler90": 0.12471398162245684
             },
-            "n": 35,
-            "winkler80": 0.11564388059661194,
-            "winkler90": 0.1586854325929147
+            "n": 38,
+            "winkler80": 0.11337950285619602,
+            "winkler90": 0.1554738770903036
           }
         },
         "ETH": {
           "24h": {
-            "held80": 0.8181818181818182,
-            "held90": 0.8181818181818182,
+            "held80": 0.8333333333333334,
+            "held90": 0.8333333333333334,
             "main": {
-              "held80": 0.7272727272727273,
-              "held90": 0.9090909090909091,
-              "winkler80": 0.18507132116082825,
-              "winkler90": 0.21848924134642242
+              "held80": 0.75,
+              "held90": 0.9166666666666666,
+              "winkler80": 0.1810779830757785,
+              "winkler90": 0.21706241754678623
             },
-            "n": 11,
-            "winkler80": 0.2092213457922002,
-            "winkler90": 0.29052442594185396
+            "n": 12,
+            "winkler80": 0.1991570107357946,
+            "winkler90": 0.2764199138699638
           },
           "8h": {
-            "held80": 0.6285714285714286,
-            "held90": 0.8,
+            "held80": 0.631578947368421,
+            "held90": 0.7894736842105263,
             "main": {
-              "held80": 0.7714285714285715,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.10688176098274342,
-              "winkler90": 0.13822317660259056
+              "held80": 0.7631578947368421,
+              "held90": 0.8421052631578947,
+              "winkler80": 0.10718749219398001,
+              "winkler90": 0.13541315889030062
             },
-            "n": 35,
-            "winkler80": 0.11424688209927421,
-            "winkler90": 0.14739772758831635
+            "n": 38,
+            "winkler80": 0.11433412968910965,
+            "winkler90": 0.14755636674620587
           }
         },
         "NEAR": {
           "24h": {
-            "held80": 0.5,
-            "held90": 0.5,
+            "held80": 0.6,
+            "held90": 0.6,
             "main": {
-              "held80": 0.5,
-              "held90": 0.5,
-              "winkler80": 0.4536232382985962,
-              "winkler90": 0.5090432307166131
+              "held80": 0.6,
+              "held90": 0.6,
+              "winkler80": 0.39142160618631394,
+              "winkler90": 0.4490465231868364
             },
-            "n": 4,
-            "winkler80": 0.5319908288773834,
-            "winkler90": 0.7271134802055732
+            "n": 5,
+            "winkler80": 0.4485951203108442,
+            "winkler90": 0.6192132710278749
           },
           "8h": {
             "held80": 0.6666666666666666,
@@ -4386,40 +4422,40 @@
             "main": {
               "held80": 1,
               "held90": 1,
-              "winkler80": 0.09757870398275074,
-              "winkler90": 0.14053385512757435
+              "winkler80": 0.09674831598401772,
+              "winkler90": 0.13937598200067883
             },
-            "n": 3,
-            "winkler80": 0.10230241575798493,
-            "winkler90": 0.12339491035210497
+            "n": 6,
+            "winkler80": 0.09958226827802912,
+            "winkler90": 0.12339491035210494
           }
         },
         "SOL": {
           "24h": {
-            "held80": 0.8181818181818182,
-            "held90": 0.8181818181818182,
+            "held80": 0.8333333333333334,
+            "held90": 0.8333333333333334,
             "main": {
-              "held80": 0.8181818181818182,
-              "held90": 0.9090909090909091,
-              "winkler80": 0.21770563952890062,
-              "winkler90": 0.3011547422804736
+              "held80": 0.8333333333333334,
+              "held90": 0.9166666666666666,
+              "winkler80": 0.2112326302156505,
+              "winkler90": 0.29180806852342056
             },
-            "n": 11,
-            "winkler80": 0.24485140382205053,
-            "winkler90": 0.3944336462417654
+            "n": 12,
+            "winkler80": 0.23008792896406935,
+            "winkler90": 0.37230361186249206
           },
           "8h": {
-            "held80": 0.7142857142857143,
-            "held90": 0.8,
+            "held80": 0.7368421052631579,
+            "held90": 0.8157894736842105,
             "main": {
-              "held80": 0.6571428571428571,
-              "held90": 0.9142857142857143,
-              "winkler80": 0.10370041137956693,
-              "winkler90": 0.12854232878570032
+              "held80": 0.6842105263157895,
+              "held90": 0.9210526315789473,
+              "winkler80": 0.10209560191928407,
+              "winkler90": 0.12749478034061
             },
-            "n": 35,
-            "winkler80": 0.12022828881715407,
-            "winkler90": 0.15213781402541793
+            "n": 38,
+            "winkler80": 0.11564999153929316,
+            "winkler90": 0.1472135776539873
           }
         },
         "XAG": {
@@ -4508,30 +4544,30 @@
         },
         "XRP": {
           "24h": {
-            "held80": 0.7272727272727273,
-            "held90": 0.7272727272727273,
+            "held80": 0.75,
+            "held90": 0.75,
             "main": {
-              "held80": 0.8181818181818182,
-              "held90": 0.8181818181818182,
-              "winkler80": 0.21506369312248153,
-              "winkler90": 0.3275538146809365
+              "held80": 0.8333333333333334,
+              "held90": 0.8333333333333334,
+              "winkler80": 0.2071735014297956,
+              "winkler90": 0.3148448765699512
             },
-            "n": 11,
-            "winkler80": 0.21803297934538293,
-            "winkler90": 0.2798703226687953
+            "n": 12,
+            "winkler80": 0.206630491635913,
+            "winkler90": 0.2674540257824252
           },
           "8h": {
-            "held80": 0.7647058823529411,
-            "held90": 0.8235294117647058,
+            "held80": 0.7567567567567568,
+            "held90": 0.8378378378378378,
             "main": {
-              "held80": 0.7647058823529411,
-              "held90": 0.9117647058823529,
-              "winkler80": 0.08368193921155874,
-              "winkler90": 0.10171684360925319
+              "held80": 0.7837837837837838,
+              "held90": 0.918918918918919,
+              "winkler80": 0.08255398787488522,
+              "winkler90": 0.10142437701043332
             },
-            "n": 34,
-            "winkler80": 0.09612813301474685,
-            "winkler90": 0.11876900153216609
+            "n": 37,
+            "winkler80": 0.09407565794788929,
+            "winkler90": 0.11621239088025591
           }
         }
       },
@@ -4546,17 +4582,17 @@
       "by": {
         "NEAR": {
           "24h": {
-            "held80": 0.5,
-            "held90": 0.5,
+            "held80": 0.6,
+            "held90": 0.6,
             "main": {
-              "held80": 0.5,
-              "held90": 0.5,
-              "winkler80": 0.4536232382985962,
-              "winkler90": 0.5090432307166131
+              "held80": 0.6,
+              "held90": 0.6,
+              "winkler80": 0.39142160618631394,
+              "winkler90": 0.4490465231868364
             },
-            "n": 4,
-            "winkler80": 0.46071047418061795,
-            "winkler90": 0.533895009259969
+            "n": 5,
+            "winkler80": 0.39990992174648365,
+            "winkler90": 0.4744407373590561
           },
           "8h": {
             "held80": null,
@@ -4684,73 +4720,73 @@
       "by": {
         "BTC": {
           "24h": {
-            "held80": 0.5714285714285714,
-            "held90": 0.7142857142857143,
+            "held80": 0.625,
+            "held90": 0.75,
             "main": {
-              "held80": 0.42857142857142855,
-              "held90": 0.7142857142857143,
-              "winkler80": 0.35795264668645616,
-              "winkler90": 0.5106046468393018
+              "held80": 0.5,
+              "held90": 0.75,
+              "winkler80": 0.3302548817822835,
+              "winkler90": 0.4711328955122112
             },
-            "n": 7,
-            "winkler80": 0.3444153753862603,
-            "winkler90": 0.47890951548282257
+            "n": 8,
+            "winkler80": 0.31703843917645436,
+            "winkler90": 0.44042692701719965
           },
           "8h": {
-            "held80": 0.5714285714285714,
-            "held90": 0.8571428571428571,
+            "held80": 0.625,
+            "held90": 0.875,
             "main": {
-              "held80": 0.5714285714285714,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.10850010126946397,
-              "winkler90": 0.14876218436582933
+              "held80": 0.625,
+              "held90": 0.875,
+              "winkler80": 0.10314267562649926,
+              "winkler90": 0.14132997196110542
             },
-            "n": 7,
-            "winkler80": 0.10593063069282403,
-            "winkler90": 0.14635338899254074
+            "n": 8,
+            "winkler80": 0.1007224024125426,
+            "winkler90": 0.1393708207034158
           }
         },
         "ETH": {
           "24h": {
-            "held80": 0.5714285714285714,
-            "held90": 0.8571428571428571,
+            "held80": 0.625,
+            "held90": 0.875,
             "main": {
-              "held80": 0.5714285714285714,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.2448759832608152,
-              "winkler90": 0.27611590042969125
+              "held80": 0.625,
+              "held90": 0.875,
+              "winkler80": 0.23141039337074218,
+              "winkler90": 0.2667723323448284
             },
-            "n": 7,
-            "winkler80": 0.24143503936284064,
-            "winkler90": 0.27013876536493664
+            "n": 8,
+            "winkler80": 0.2282640455950856,
+            "winkler90": 0.2606349960948482
           },
           "8h": {
-            "held80": 0.42857142857142855,
-            "held90": 0.7142857142857143,
+            "held80": 0.375,
+            "held90": 0.75,
             "main": {
-              "held80": 0.42857142857142855,
-              "held90": 0.7142857142857143,
-              "winkler80": 0.14131999138834636,
-              "winkler90": 0.15162887383517268
+              "held80": 0.375,
+              "held90": 0.625,
+              "winkler80": 0.14565938507135012,
+              "winkler90": 0.14339840965764616
             },
-            "n": 7,
-            "winkler80": 0.13872840150561644,
-            "winkler90": 0.15233669534252567
+            "n": 8,
+            "winkler80": 0.14177902596084593,
+            "winkler90": 0.14374512185150592
           }
         },
         "NEAR": {
           "24h": {
-            "held80": 0.5,
-            "held90": 0.5,
+            "held80": 0.6,
+            "held90": 0.6,
             "main": {
-              "held80": 0.5,
-              "held90": 0.5,
-              "winkler80": 0.4536232382985962,
-              "winkler90": 0.5090432307166131
+              "held80": 0.6,
+              "held90": 0.6,
+              "winkler80": 0.39142160618631394,
+              "winkler90": 0.4490465231868364
             },
-            "n": 4,
-            "winkler80": 0.4535965272225071,
-            "winkler90": 0.5081149870884866
+            "n": 5,
+            "winkler80": 0.3913051261793016,
+            "winkler90": 0.44876527561782453
           },
           "8h": {
             "held80": 1,
@@ -4758,68 +4794,68 @@
             "main": {
               "held80": 1,
               "held90": 1,
-              "winkler80": 0.09829050554190623,
-              "winkler90": 0.14142224719204516
+              "winkler80": 0.09754898126264513,
+              "winkler90": 0.140459342802957
             },
-            "n": 1,
-            "winkler80": 0.09731913064560221,
-            "winkler90": 0.14108121890131953
+            "n": 2,
+            "winkler80": 0.09810215490502422,
+            "winkler90": 0.14012132334753385
           }
         },
         "SOL": {
           "24h": {
-            "held80": 0.7142857142857143,
-            "held90": 0.7142857142857143,
+            "held80": 0.75,
+            "held90": 0.75,
             "main": {
-              "held80": 0.7142857142857143,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.2965964502698704,
-              "winkler90": 0.41200823061561864
+              "held80": 0.75,
+              "held90": 0.875,
+              "winkler80": 0.27702558495737406,
+              "winkler90": 0.3841315339381459
             },
-            "n": 7,
-            "winkler80": 0.28870832628344184,
-            "winkler90": 0.4064344248364871
+            "n": 8,
+            "winkler80": 0.26924567139167543,
+            "winkler90": 0.378810884519992
           },
           "8h": {
-            "held80": 0.7142857142857143,
-            "held90": 0.7142857142857143,
+            "held80": 0.75,
+            "held90": 0.75,
             "main": {
-              "held80": 0.7142857142857143,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.1228700521843811,
-              "winkler90": 0.15142416947907203
+              "held80": 0.75,
+              "held90": 0.875,
+              "winkler80": 0.11605491112460531,
+              "winkler90": 0.14430030184290416
             },
-            "n": 7,
-            "winkler80": 0.12345023794862116,
-            "winkler90": 0.1594632776314794
+            "n": 8,
+            "winkler80": 0.11652052244799646,
+            "winkler90": 0.15142414709123198
           }
         },
         "XRP": {
           "24h": {
-            "held80": 0.7142857142857143,
-            "held90": 0.7142857142857143,
+            "held80": 0.75,
+            "held90": 0.75,
             "main": {
-              "held80": 0.7142857142857143,
-              "held90": 0.7142857142857143,
-              "winkler80": 0.29833956527743005,
-              "winkler90": 0.4563521956831656
+              "held80": 0.75,
+              "held90": 0.75,
+              "winkler80": 0.27609479371903256,
+              "winkler90": 0.42118899089140904
             },
-            "n": 7,
-            "winkler80": 0.29172372873867924,
-            "winkler90": 0.4234327299637052
+            "n": 8,
+            "winkler80": 0.27056883209872756,
+            "winkler90": 0.39388688907106395
           },
           "8h": {
-            "held80": 0.8571428571428571,
-            "held90": 0.8571428571428571,
+            "held80": 0.875,
+            "held90": 0.875,
             "main": {
-              "held80": 0.8571428571428571,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.07029660464977629,
-              "winkler90": 0.09495831136332546
+              "held80": 0.875,
+              "held90": 0.875,
+              "winkler80": 0.06848281643508519,
+              "winkler90": 0.0928886912635111
             },
-            "n": 7,
-            "winkler80": 0.06976011831806754,
-            "winkler90": 0.08869988670077933
+            "n": 8,
+            "winkler80": 0.06806421283978736,
+            "winkler90": 0.08744373813014658
           }
         }
       },
@@ -4838,73 +4874,73 @@
       "by": {
         "BTC": {
           "24h": {
-            "held80": 0.5714285714285714,
-            "held90": 0.7142857142857143,
+            "held80": 0.625,
+            "held90": 0.75,
             "main": {
-              "held80": 0.42857142857142855,
-              "held90": 0.7142857142857143,
-              "winkler80": 0.35795264668645616,
-              "winkler90": 0.5106046468393018
+              "held80": 0.5,
+              "held90": 0.75,
+              "winkler80": 0.3302548817822835,
+              "winkler90": 0.4711328955122112
             },
-            "n": 7,
-            "winkler80": 0.3662637974783145,
-            "winkler90": 0.5433011040165653
+            "n": 8,
+            "winkler80": 0.3358734310624639,
+            "winkler90": 0.49757707574676363
           },
           "8h": {
-            "held80": 0.5714285714285714,
-            "held90": 0.8571428571428571,
+            "held80": 0.5,
+            "held90": 0.875,
             "main": {
-              "held80": 0.5714285714285714,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.10850010126946397,
-              "winkler90": 0.14876218436582933
+              "held80": 0.625,
+              "held90": 0.875,
+              "winkler80": 0.10314267562649926,
+              "winkler90": 0.14132997196110542
             },
-            "n": 7,
-            "winkler80": 0.11714018909814303,
-            "winkler90": 0.15015286592696783
+            "n": 8,
+            "winkler80": 0.11049470264009209,
+            "winkler90": 0.14208854429083032
           }
         },
         "ETH": {
           "24h": {
-            "held80": 0.5714285714285714,
-            "held90": 0.8571428571428571,
+            "held80": 0.625,
+            "held90": 0.875,
             "main": {
-              "held80": 0.5714285714285714,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.2448759832608152,
-              "winkler90": 0.27611590042969125
+              "held80": 0.625,
+              "held90": 0.875,
+              "winkler80": 0.23141039337074218,
+              "winkler90": 0.2667723323448284
             },
-            "n": 7,
-            "winkler80": 0.23552879489257797,
-            "winkler90": 0.3011789829930951
+            "n": 8,
+            "winkler80": 0.2214587275486043,
+            "winkler90": 0.28620018548467063
           },
           "8h": {
-            "held80": 0.42857142857142855,
-            "held90": 0.5714285714285714,
+            "held80": 0.375,
+            "held90": 0.5,
             "main": {
-              "held80": 0.42857142857142855,
-              "held90": 0.7142857142857143,
-              "winkler80": 0.14131999138834636,
-              "winkler90": 0.15162887383517268
+              "held80": 0.375,
+              "held90": 0.625,
+              "winkler80": 0.14565938507135012,
+              "winkler90": 0.14339840965764616
             },
-            "n": 7,
-            "winkler80": 0.14853511064218197,
-            "winkler90": 0.1602891604405526
+            "n": 8,
+            "winkler80": 0.15340465251891935,
+            "winkler90": 0.15570246812797434
           }
         },
         "NEAR": {
           "24h": {
-            "held80": 0.5,
-            "held90": 0.5,
+            "held80": 0.6,
+            "held90": 0.6,
             "main": {
-              "held80": 0.5,
-              "held90": 0.5,
-              "winkler80": 0.4536232382985962,
-              "winkler90": 0.5090432307166131
+              "held80": 0.6,
+              "held90": 0.6,
+              "winkler80": 0.39142160618631394,
+              "winkler90": 0.4490465231868364
             },
-            "n": 4,
-            "winkler80": 0.5251129291893574,
-            "winkler90": 0.7278271904994499
+            "n": 5,
+            "winkler80": 0.4459300123741007,
+            "winkler90": 0.6200803101092742
           },
           "8h": {
             "held80": 1,
@@ -4912,68 +4948,68 @@
             "main": {
               "held80": 1,
               "held90": 1,
-              "winkler80": 0.09829050554190623,
-              "winkler90": 0.14142224719204516
+              "winkler80": 0.09754898126264513,
+              "winkler90": 0.140459342802957
             },
-            "n": 1,
-            "winkler80": 0.09801258348169498,
-            "winkler90": 0.1407959969247226
+            "n": 2,
+            "winkler80": 0.08674959221222855,
+            "winkler90": 0.12470621492509412
           }
         },
         "SOL": {
           "24h": {
-            "held80": 0.7142857142857143,
-            "held90": 0.8571428571428571,
+            "held80": 0.75,
+            "held90": 0.875,
             "main": {
-              "held80": 0.7142857142857143,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.2965964502698704,
-              "winkler90": 0.41200823061561864
+              "held80": 0.75,
+              "held90": 0.875,
+              "winkler80": 0.27702558495737406,
+              "winkler90": 0.3841315339381459
             },
-            "n": 7,
-            "winkler80": 0.30290888490872053,
-            "winkler90": 0.43783723015009074
+            "n": 8,
+            "winkler80": 0.28012563807258006,
+            "winkler90": 0.4036243385133226
           },
           "8h": {
-            "held80": 0.7142857142857143,
-            "held90": 0.8571428571428571,
+            "held80": 0.75,
+            "held90": 0.875,
             "main": {
-              "held80": 0.7142857142857143,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.1228700521843811,
-              "winkler90": 0.15142416947907203
+              "held80": 0.75,
+              "held90": 0.875,
+              "winkler80": 0.11605491112460531,
+              "winkler90": 0.14430030184290416
             },
-            "n": 7,
-            "winkler80": 0.12259920299095471,
-            "winkler90": 0.1527146076080634
+            "n": 8,
+            "winkler80": 0.11503626993020519,
+            "winkler90": 0.1444216971083585
           }
         },
         "XRP": {
           "24h": {
-            "held80": 0.7142857142857143,
-            "held90": 0.7142857142857143,
+            "held80": 0.75,
+            "held90": 0.75,
             "main": {
-              "held80": 0.7142857142857143,
-              "held90": 0.7142857142857143,
-              "winkler80": 0.29833956527743005,
-              "winkler90": 0.4563521956831656
+              "held80": 0.75,
+              "held90": 0.75,
+              "winkler80": 0.27609479371903256,
+              "winkler90": 0.42118899089140904
             },
-            "n": 7,
-            "winkler80": 0.3073261410469419,
-            "winkler90": 0.48810954346032254
+            "n": 8,
+            "winkler80": 0.28196484251591025,
+            "winkler90": 0.4461560255570305
           },
           "8h": {
-            "held80": 0.8571428571428571,
-            "held90": 0.8571428571428571,
+            "held80": 0.875,
+            "held90": 0.875,
             "main": {
-              "held80": 0.8571428571428571,
-              "held90": 0.8571428571428571,
-              "winkler80": 0.07029660464977629,
-              "winkler90": 0.09495831136332546
+              "held80": 0.875,
+              "held90": 0.875,
+              "winkler80": 0.06848281643508519,
+              "winkler90": 0.0928886912635111
             },
-            "n": 7,
-            "winkler80": 0.07136652662355461,
-            "winkler90": 0.09786919733256186
+            "n": 8,
+            "winkler80": 0.068978837977348,
+            "winkler90": 0.09483811883506094
           }
         }
       },
@@ -5005,6 +5041,6 @@
     "Metal prices: gold-api.com"
   ],
   "disclaimer": "Forecast, not financial advice.",
-  "generated_at": 1796630059,
+  "generated_at": 1796689683,
   "labels": []
 }
