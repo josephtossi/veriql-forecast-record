@@ -248,14 +248,14 @@
       "test": "pooled GATED post-conformal Winkler 90 across the eta grid, rows matched across the grid; GATED 90% coverage in the 60 days after each pre-lock shock start, reported only"
     }
   ],
-  "generated_at": 1796862491,
+  "generated_at": 1796912394,
   "labels": [],
   "self_correction": [
     {
       "asset": "BTC",
       "checks": 2939,
       "horizon": "24h",
-      "ratio": 1.0008714541690475
+      "ratio": 1.0008714541690473
     },
     {
       "asset": "BTC",
@@ -267,7 +267,7 @@
       "asset": "ETH",
       "checks": 2939,
       "horizon": "24h",
-      "ratio": 0.9956894884360048
+      "ratio": 0.9956894884360051
     },
     {
       "asset": "ETH",
@@ -279,19 +279,19 @@
       "asset": "XRP",
       "checks": 2939,
       "horizon": "24h",
-      "ratio": 0.9931444629193017
+      "ratio": 0.9931444629193019
     },
     {
       "asset": "XRP",
       "checks": 8937,
       "horizon": "8h",
-      "ratio": 0.9959520043419822
+      "ratio": 0.995952004341982
     },
     {
       "asset": "SOL",
       "checks": 1129,
       "horizon": "24h",
-      "ratio": 1.0071061737711158
+      "ratio": 1.0071061737711156
     },
     {
       "asset": "SOL",
