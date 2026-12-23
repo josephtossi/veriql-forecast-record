@@ -254,104 +254,104 @@
       "test": "pooled GATED post-conformal Winkler 90 across the eta grid, rows matched across the grid; GATED 90% coverage in the 60 days after each pre-lock shock start, reported only"
     }
   ],
-  "generated_at": 1797899323,
+  "generated_at": 1798005114,
   "labels": [],
   "self_correction": [
     {
       "asset": "BTC",
-      "checks": 2951,
+      "checks": 2952,
       "horizon": "24h",
-      "ratio": 1.0005699630458502
+      "ratio": 1.0007899139765881
     },
     {
       "asset": "BTC",
-      "checks": 8973,
+      "checks": 8976,
       "horizon": "8h",
-      "ratio": 0.9950342081753496
+      "ratio": 0.9951668919621703
     },
     {
       "asset": "ETH",
-      "checks": 2951,
+      "checks": 2952,
       "horizon": "24h",
-      "ratio": 0.9956398137299963
+      "ratio": 0.9956161448397047
     },
     {
       "asset": "ETH",
-      "checks": 8973,
+      "checks": 8976,
       "horizon": "8h",
-      "ratio": 0.9961359056260627
+      "ratio": 0.9962467408687516
     },
     {
       "asset": "XRP",
-      "checks": 2951,
+      "checks": 2952,
       "horizon": "24h",
-      "ratio": 0.9930861833688269
+      "ratio": 0.9930577997583128
     },
     {
       "asset": "XRP",
-      "checks": 8973,
+      "checks": 8976,
       "horizon": "8h",
-      "ratio": 0.9961989545991666
+      "ratio": 0.996318373184266
     },
     {
       "asset": "SOL",
-      "checks": 1141,
+      "checks": 1142,
       "horizon": "24h",
-      "ratio": 1.0066041998602555
+      "ratio": 1.0065607930482117
     },
     {
       "asset": "SOL",
-      "checks": 3343,
+      "checks": 3346,
       "horizon": "8h",
-      "ratio": 1.022169755087947
+      "ratio": 1.0223153411620172
     },
     {
       "asset": "NEAR",
-      "checks": 1280,
+      "checks": 1281,
       "horizon": "24h",
-      "ratio": 1.0024020749329303
+      "ratio": 1.0023640936240201
     },
     {
       "asset": "NEAR",
-      "checks": 3864,
+      "checks": 3867,
       "horizon": "8h",
-      "ratio": 1.0131034237574923
+      "ratio": 1.0132328493885219
     },
     {
       "asset": "XAU",
-      "checks": 8,
+      "checks": 9,
       "horizon": "24h",
-      "ratio": 0.9974113608833376
+      "ratio": 0.9972129602201554
     },
     {
       "asset": "XAU",
-      "checks": 30,
+      "checks": 33,
       "horizon": "8h",
-      "ratio": 1.0032201380457868
+      "ratio": 1.0028065461035938
     },
     {
       "asset": "XAG",
-      "checks": 8,
+      "checks": 9,
       "horizon": "24h",
-      "ratio": 0.9974113608833377
+      "ratio": 0.9972129602201556
     },
     {
       "asset": "XAG",
-      "checks": 30,
+      "checks": 33,
       "horizon": "8h",
-      "ratio": 1.001692419085261
+      "ratio": 1.0012623523997757
     },
     {
       "asset": "XAUXAG",
-      "checks": 8,
+      "checks": 9,
       "horizon": "24h",
-      "ratio": 0.9974113608833377
+      "ratio": 0.9972129602201556
     },
     {
       "asset": "XAUXAG",
-      "checks": 30,
+      "checks": 33,
       "horizon": "8h",
-      "ratio": 1.0034368092920258
+      "ratio": 1.0030232173498324
     }
   ]
 }

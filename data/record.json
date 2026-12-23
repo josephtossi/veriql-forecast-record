@@ -1,37 +1,37 @@
 {
   "BTC": {
     "24h": {
-      "checks": 26,
-      "held80": 0.7307692307692307,
-      "held90": 0.9230769230769231,
+      "checks": 27,
+      "held80": 0.7037037037037037,
+      "held90": 0.8888888888888888,
       "touch_bins": [
         {
-          "checks": 103,
-          "happened": 5,
+          "checks": 107,
+          "happened": 6,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 45,
-          "happened": 6,
+          "checks": 47,
+          "happened": 7,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
         {
-          "checks": 19,
-          "happened": 6,
+          "checks": 20,
+          "happened": 7,
           "p_hi": 0.3,
           "p_lo": 0.2
         },
         {
-          "checks": 36,
+          "checks": 37,
           "happened": 13,
           "p_hi": 0.4,
           "p_lo": 0.3
         },
         {
-          "checks": 28,
-          "happened": 14,
+          "checks": 30,
+          "happened": 15,
           "p_hi": 0.5,
           "p_lo": 0.4
         },
@@ -48,8 +48,8 @@
           "p_lo": 0.6
         },
         {
-          "checks": 23,
-          "happened": 17,
+          "checks": 25,
+          "happened": 18,
           "p_hi": 0.8,
           "p_lo": 0.7
         },
@@ -68,49 +68,49 @@
       ]
     },
     "8h": {
-      "checks": 80,
-      "held80": 0.775,
-      "held90": 0.9125,
-      "now_held80": 0.7871794871794872,
-      "now_held90": 0.8760683760683761,
+      "checks": 83,
+      "held80": 0.7710843373493976,
+      "held90": 0.9036144578313253,
+      "now_held80": 0.7818930041152263,
+      "now_held90": 0.8691358024691358,
       "now_history_held80": 0.7965657918772453,
       "now_history_held90": 0.8912500761127686,
       "now_history_windows": 1095,
-      "now_windows": 78,
+      "now_windows": 81,
       "touch_bins": [
         {
-          "checks": 527,
-          "happened": 12,
+          "checks": 549,
+          "happened": 15,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 113,
-          "happened": 19,
+          "checks": 118,
+          "happened": 20,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
         {
-          "checks": 79,
+          "checks": 81,
           "happened": 19,
           "p_hi": 0.3,
           "p_lo": 0.2
         },
         {
-          "checks": 65,
+          "checks": 66,
           "happened": 29,
           "p_hi": 0.4,
           "p_lo": 0.3
         },
         {
-          "checks": 63,
-          "happened": 29,
+          "checks": 66,
+          "happened": 31,
           "p_hi": 0.5,
           "p_lo": 0.4
         },
         {
-          "checks": 56,
-          "happened": 32,
+          "checks": 59,
+          "happened": 34,
           "p_hi": 0.6,
           "p_lo": 0.5
         },
@@ -143,9 +143,9 @@
   },
   "ETH": {
     "24h": {
-      "checks": 26,
-      "held80": 0.7692307692307693,
-      "held90": 0.9230769230769231,
+      "checks": 27,
+      "held80": 0.7777777777777778,
+      "held90": 0.9259259259259259,
       "now_bins": [
         {
           "checks": 8146,
@@ -273,14 +273,14 @@
       ],
       "touch_bins": [
         {
-          "checks": 93,
+          "checks": 97,
           "happened": 4,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 40,
-          "happened": 5,
+          "checks": 42,
+          "happened": 6,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
@@ -291,20 +291,20 @@
           "p_lo": 0.2
         },
         {
-          "checks": 29,
-          "happened": 9,
+          "checks": 30,
+          "happened": 10,
           "p_hi": 0.4,
           "p_lo": 0.3
         },
         {
-          "checks": 27,
+          "checks": 28,
           "happened": 11,
           "p_hi": 0.5,
           "p_lo": 0.4
         },
         {
-          "checks": 30,
-          "happened": 18,
+          "checks": 32,
+          "happened": 20,
           "p_hi": 0.6,
           "p_lo": 0.5
         },
@@ -315,8 +315,8 @@
           "p_lo": 0.6
         },
         {
-          "checks": 25,
-          "happened": 20,
+          "checks": 27,
+          "happened": 22,
           "p_hi": 0.8,
           "p_lo": 0.7
         },
@@ -335,37 +335,37 @@
       ]
     },
     "8h": {
-      "checks": 80,
-      "held80": 0.7625,
-      "held90": 0.825,
-      "now_held80": 0.7666666666666667,
-      "now_held90": 0.852991452991453,
+      "checks": 83,
+      "held80": 0.7469879518072289,
+      "held90": 0.8192771084337349,
+      "now_held80": 0.7580246913580246,
+      "now_held90": 0.8452674897119341,
       "now_history_held80": 0.7944204178595359,
       "now_history_held90": 0.8878601449716756,
       "now_history_windows": 1095,
-      "now_windows": 78,
+      "now_windows": 81,
       "touch_bins": [
         {
-          "checks": 496,
-          "happened": 13,
+          "checks": 515,
+          "happened": 14,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 117,
-          "happened": 20,
+          "checks": 121,
+          "happened": 21,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
         {
-          "checks": 87,
-          "happened": 21,
+          "checks": 92,
+          "happened": 23,
           "p_hi": 0.3,
           "p_lo": 0.2
         },
         {
-          "checks": 72,
-          "happened": 30,
+          "checks": 74,
+          "happened": 31,
           "p_hi": 0.4,
           "p_lo": 0.3
         },
@@ -376,14 +376,14 @@
           "p_lo": 0.4
         },
         {
-          "checks": 47,
-          "happened": 29,
+          "checks": 51,
+          "happened": 33,
           "p_hi": 0.6,
           "p_lo": 0.5
         },
         {
-          "checks": 68,
-          "happened": 48,
+          "checks": 70,
+          "happened": 49,
           "p_hi": 0.7,
           "p_lo": 0.6
         },
@@ -410,37 +410,37 @@
   },
   "NEAR": {
     "24h": {
-      "checks": 19,
-      "held80": 0.7368421052631579,
-      "held90": 0.8421052631578947,
+      "checks": 20,
+      "held80": 0.75,
+      "held90": 0.85,
       "touch_bins": [
         {
-          "checks": 32,
+          "checks": 34,
           "happened": 0,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 32,
+          "checks": 34,
           "happened": 2,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
         {
-          "checks": 13,
-          "happened": 5,
+          "checks": 14,
+          "happened": 6,
           "p_hi": 0.3,
           "p_lo": 0.2
         },
         {
-          "checks": 19,
-          "happened": 4,
+          "checks": 20,
+          "happened": 5,
           "p_hi": 0.4,
           "p_lo": 0.3
         },
         {
-          "checks": 10,
-          "happened": 5,
+          "checks": 12,
+          "happened": 7,
           "p_hi": 0.5,
           "p_lo": 0.4
         },
@@ -451,14 +451,14 @@
           "p_lo": 0.5
         },
         {
-          "checks": 32,
-          "happened": 20,
+          "checks": 34,
+          "happened": 22,
           "p_hi": 0.7,
           "p_lo": 0.6
         },
         {
-          "checks": 32,
-          "happened": 26,
+          "checks": 34,
+          "happened": 28,
           "p_hi": 0.8,
           "p_lo": 0.7
         },
@@ -477,25 +477,25 @@
       ]
     },
     "8h": {
-      "checks": 47,
-      "held80": 0.9148936170212766,
-      "held90": 0.9574468085106383,
+      "checks": 50,
+      "held80": 0.88,
+      "held90": 0.94,
       "touch_bins": [
         {
-          "checks": 191,
-          "happened": 0,
+          "checks": 206,
+          "happened": 1,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 91,
-          "happened": 8,
+          "checks": 94,
+          "happened": 9,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
         {
-          "checks": 40,
-          "happened": 8,
+          "checks": 46,
+          "happened": 12,
           "p_hi": 0.3,
           "p_lo": 0.2
         },
@@ -506,8 +506,8 @@
           "p_lo": 0.3
         },
         {
-          "checks": 90,
-          "happened": 40,
+          "checks": 96,
+          "happened": 44,
           "p_hi": 0.5,
           "p_lo": 0.4
         },
@@ -518,8 +518,8 @@
           "p_lo": 0.5
         },
         {
-          "checks": 94,
-          "happened": 66,
+          "checks": 100,
+          "happened": 70,
           "p_hi": 0.7,
           "p_lo": 0.6
         },
@@ -546,9 +546,9 @@
   },
   "SOL": {
     "24h": {
-      "checks": 26,
-      "held80": 0.8461538461538461,
-      "held90": 0.9615384615384616,
+      "checks": 27,
+      "held80": 0.8518518518518519,
+      "held90": 0.9629629629629629,
       "now_bins": [
         {
           "checks": 8630,
@@ -676,14 +676,14 @@
       ],
       "touch_bins": [
         {
-          "checks": 97,
+          "checks": 101,
           "happened": 4,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 40,
-          "happened": 5,
+          "checks": 42,
+          "happened": 6,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
@@ -694,8 +694,8 @@
           "p_lo": 0.2
         },
         {
-          "checks": 29,
-          "happened": 9,
+          "checks": 31,
+          "happened": 10,
           "p_hi": 0.4,
           "p_lo": 0.3
         },
@@ -706,8 +706,8 @@
           "p_lo": 0.4
         },
         {
-          "checks": 33,
-          "happened": 20,
+          "checks": 35,
+          "happened": 22,
           "p_hi": 0.6,
           "p_lo": 0.5
         },
@@ -718,8 +718,8 @@
           "p_lo": 0.6
         },
         {
-          "checks": 29,
-          "happened": 23,
+          "checks": 31,
+          "happened": 25,
           "p_hi": 0.8,
           "p_lo": 0.7
         },
@@ -738,55 +738,55 @@
       ]
     },
     "8h": {
-      "checks": 80,
-      "held80": 0.775,
-      "held90": 0.9375,
-      "now_held80": 0.8085470085470086,
-      "now_held90": 0.9034188034188034,
+      "checks": 83,
+      "held80": 0.7710843373493976,
+      "held90": 0.927710843373494,
+      "now_held80": 0.8016460905349794,
+      "now_held90": 0.897119341563786,
       "now_history_held80": 0.794300328827183,
       "now_history_held90": 0.8841188649372793,
       "now_history_windows": 1095,
-      "now_windows": 78,
+      "now_windows": 81,
       "touch_bins": [
         {
-          "checks": 493,
-          "happened": 11,
+          "checks": 513,
+          "happened": 13,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 121,
-          "happened": 20,
+          "checks": 126,
+          "happened": 21,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
         {
-          "checks": 77,
-          "happened": 19,
+          "checks": 80,
+          "happened": 21,
           "p_hi": 0.3,
           "p_lo": 0.2
         },
         {
-          "checks": 60,
+          "checks": 62,
           "happened": 16,
           "p_hi": 0.4,
           "p_lo": 0.3
         },
         {
-          "checks": 64,
+          "checks": 65,
           "happened": 34,
           "p_hi": 0.5,
           "p_lo": 0.4
         },
         {
-          "checks": 62,
-          "happened": 36,
+          "checks": 65,
+          "happened": 39,
           "p_hi": 0.6,
           "p_lo": 0.5
         },
         {
-          "checks": 53,
-          "happened": 31,
+          "checks": 55,
+          "happened": 32,
           "p_hi": 0.7,
           "p_lo": 0.6
         },
@@ -813,8 +813,8 @@
   },
   "XAG": {
     "24h": {
-      "checks": 8,
-      "held80": 0.75,
+      "checks": 9,
+      "held80": 0.7777777777777778,
       "held90": 1,
       "touch_bins": [
         {
@@ -880,9 +880,9 @@
       ]
     },
     "8h": {
-      "checks": 30,
-      "held80": 0.9333333333333333,
-      "held90": 0.9666666666666667,
+      "checks": 33,
+      "held80": 0.9393939393939394,
+      "held90": 0.9696969696969697,
       "touch_bins": [
         {
           "checks": 0,
@@ -949,7 +949,7 @@
   },
   "XAU": {
     "24h": {
-      "checks": 8,
+      "checks": 9,
       "held80": 1,
       "held90": 1,
       "touch_bins": [
@@ -1016,9 +1016,9 @@
       ]
     },
     "8h": {
-      "checks": 30,
-      "held80": 0.9333333333333333,
-      "held90": 0.9666666666666667,
+      "checks": 33,
+      "held80": 0.9393939393939394,
+      "held90": 0.9696969696969697,
       "touch_bins": [
         {
           "checks": 0,
@@ -1085,8 +1085,8 @@
   },
   "XAUXAG": {
     "24h": {
-      "checks": 8,
-      "held80": 0.625,
+      "checks": 9,
+      "held80": 0.6666666666666666,
       "held90": 1,
       "touch_bins": [
         {
@@ -1152,8 +1152,8 @@
       ]
     },
     "8h": {
-      "checks": 30,
-      "held80": 0.9,
+      "checks": 33,
+      "held80": 0.8787878787878788,
       "held90": 1,
       "touch_bins": [
         {
@@ -1221,9 +1221,9 @@
   },
   "XRP": {
     "24h": {
-      "checks": 26,
-      "held80": 0.8076923076923077,
-      "held90": 0.8846153846153846,
+      "checks": 27,
+      "held80": 0.8148148148148148,
+      "held90": 0.8888888888888888,
       "now_bins": [
         {
           "checks": 9234,
@@ -1351,32 +1351,32 @@
       ],
       "touch_bins": [
         {
-          "checks": 102,
+          "checks": 106,
           "happened": 4,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 44,
-          "happened": 5,
+          "checks": 46,
+          "happened": 6,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
         {
-          "checks": 28,
-          "happened": 7,
+          "checks": 29,
+          "happened": 8,
           "p_hi": 0.3,
           "p_lo": 0.2
         },
         {
-          "checks": 24,
+          "checks": 25,
           "happened": 7,
           "p_hi": 0.4,
           "p_lo": 0.3
         },
         {
-          "checks": 26,
-          "happened": 11,
+          "checks": 28,
+          "happened": 13,
           "p_hi": 0.5,
           "p_lo": 0.4
         },
@@ -1393,8 +1393,8 @@
           "p_lo": 0.6
         },
         {
-          "checks": 25,
-          "happened": 21,
+          "checks": 27,
+          "happened": 23,
           "p_hi": 0.8,
           "p_lo": 0.7
         },
@@ -1413,30 +1413,30 @@
       ]
     },
     "8h": {
-      "checks": 79,
-      "held80": 0.810126582278481,
-      "held90": 0.8987341772151899,
-      "now_held80": 0.7801801801801802,
-      "now_held90": 0.8792792792792793,
+      "checks": 82,
+      "held80": 0.8048780487804879,
+      "held90": 0.8902439024390244,
+      "now_held80": 0.7722943722943723,
+      "now_held90": 0.8718614718614719,
       "now_history_held80": 0.7722705961152043,
       "now_history_held90": 0.882664555805882,
       "now_history_windows": 1095,
-      "now_windows": 74,
+      "now_windows": 77,
       "touch_bins": [
         {
-          "checks": 536,
-          "happened": 13,
+          "checks": 558,
+          "happened": 15,
           "p_hi": 0.1,
           "p_lo": 0
         },
         {
-          "checks": 98,
-          "happened": 14,
+          "checks": 103,
+          "happened": 16,
           "p_hi": 0.2,
           "p_lo": 0.1
         },
         {
-          "checks": 87,
+          "checks": 90,
           "happened": 20,
           "p_hi": 0.3,
           "p_lo": 0.2
@@ -1448,14 +1448,14 @@
           "p_lo": 0.3
         },
         {
-          "checks": 55,
-          "happened": 30,
+          "checks": 59,
+          "happened": 33,
           "p_hi": 0.5,
           "p_lo": 0.4
         },
         {
-          "checks": 51,
-          "happened": 30,
+          "checks": 53,
+          "happened": 31,
           "p_hi": 0.6,
           "p_lo": 0.5
         },
@@ -1492,6 +1492,6 @@
     "Metal prices: gold-api.com"
   ],
   "disclaimer": "Forecast, not financial advice.",
-  "generated_at": 1797899323,
+  "generated_at": 1798005114,
   "labels": []
 }
